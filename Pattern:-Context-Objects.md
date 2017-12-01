@@ -53,3 +53,4 @@ The Evobolics modules do use the context pattern with the caveat that it is only
 * [Pass Around Ginormous Context Objects](http://misko.hevery.com/2008/10/27/pass-around-ginormous-context-objects/)
 * [Context Object - A Design Pattern for Efficient Information Sharing across Multiple System Layers](https://www.dre.vanderbilt.edu/~schmidt/PDF/Context-Object-Pattern.pdf)
 * [Iluwatar's Context Object Pattern](https://github.com/iluwatar/java-design-patterns/issues/233)
+* [Core J2EE Patterns](http://corej2eepatterns.com/ContextObject.htm)
