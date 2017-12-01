@@ -1,5 +1,7 @@
 # Introduction
 
+These are helpful guidelines for a team to follow when working with C# projects and solutions.
+
 # Guidelines
 
 ## Naming Conventions
