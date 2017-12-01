@@ -1,0 +1,1 @@
+The purpose of this page is how to put all the design patterns together to actually build a solution that does not collapse under its own weight.  
