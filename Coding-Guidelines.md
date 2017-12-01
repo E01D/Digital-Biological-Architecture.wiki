@@ -2,7 +2,7 @@
 
 # Guidelines
 
-## Naming
+## Naming Conventions
 
 ### Variable Names
 
