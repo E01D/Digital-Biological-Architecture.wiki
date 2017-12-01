@@ -114,3 +114,4 @@ The following is our standard class definition for a context as of the time of w
 * [Context Object - A Design Pattern for Efficient Information Sharing across Multiple System Layers](https://www.dre.vanderbilt.edu/~schmidt/PDF/Context-Object-Pattern.pdf)
 * [Iluwatar's Context Object Pattern](https://github.com/iluwatar/java-design-patterns/issues/233)
 * [Core J2EE Patterns](http://corej2eepatterns.com/ContextObject.htm)
+* [The Ambient Context Design Pattern in .NET](https://aabs.wordpress.com/2007/12/31/the-ambient-context-design-pattern-in-net/)
