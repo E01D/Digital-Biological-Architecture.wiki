@@ -5,17 +5,31 @@ The purpose of this page is how to put all the design patterns together to actua
 # Library Naming
 
 # Library Structure
+
 ##Have a framework library
+
 The first thing a solution needs is to have a library that can contain the basic of the basic code.  
 
+This library should be very skimpy on filling out any APIs.  Any APIs here should be defined by using interfaces and then fully built out in libraries that reference this base level framework.
+
 The Evobolics base library is the E01D.Framework. It contains the following features.
-* Context
+* Associations
+* Context Objects
+* Dynamic Collections Exposure
 * Exceptions
 * The X Class
+* Logging
+
+### Associations
 
 ### Context Objects
 
-For more information on why context objects are incorporated into the application, please see the article discussing the Context Object Pattern
+The two 
+* Security Information
+** Test
+* Transaction information
+
+For more information on why context objects are incorporated into the application, please see the article discussing the Context Object Pattern. 
 
 ### The X Class
 
