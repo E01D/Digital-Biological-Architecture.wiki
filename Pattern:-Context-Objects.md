@@ -4,12 +4,12 @@
 
 Context Object
 
-## Problem(s)
+## Motivation / Forces
 
 Tracking client and server relationship.
 Who am I talking to on the other end of the call. 
 
-Examples include HTTP.
+Examples include the ASP.NET HttpRequest Context
 
 The context problem helps solve four different problems.  
 
