@@ -14,7 +14,15 @@ args
 
 #### Private
 
+```csharp
+_APrivateField
+```
+
 #### Public
+
+```csharp
+_APublicField
+```
 
 ### Parameter Names
 
