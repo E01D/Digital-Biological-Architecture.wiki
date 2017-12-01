@@ -2,4 +2,4 @@ Welcome to our Architecture wiki!
 
 Here Evobolics examines various design patterns and how to put them all together to form a working solution architecture that can be reused.  
 
-* [Context Objects](https://github.com/E01D/Architecture/wiki/Context-Objects)
+* [Design Patterns](https://github.com/E01D/Architecture/wiki/Design-Patterns)
