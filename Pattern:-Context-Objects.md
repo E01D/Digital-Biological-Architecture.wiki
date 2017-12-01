@@ -49,6 +49,49 @@ Need to pass around security information
 
 The Evobolics modules do use the context pattern with the caveat that it is only used for logic and data layer classes.  All code that does not need to access transaction information, security information, or database contexts does not touch this pattern.  The context interface Context_I is declared in our base framework library so that very few objects can be added to it by default.  An interface though is used by all the methods to allow for it to be extended as necessary.  It was chosen to be passed around the logic and data layers for speed concerns.  It also allows for context like operations to exist without having to have a Inversion of Control container instigated first.  
 
+```csharp
+public interface Context_I:Id_I
+    {
+        /// <summary>
+        /// Gets or sets the current transaction that is associated with the context.  
+        /// </summary>
+        /// <remarks>
+        /// This takes the place of the OpContxt_I that only had a transaction and a success flag.  The succes flag has been moved to the transaction class, as that is what it really relates too.
+        /// Prior to this change, there had to be two perform op calls.
+        /// </remarks>
+        TransactionContext_I Transaction { get; set; }
+
+        object SyncRoot { get; set; }
+
+        /// <summary>
+        /// Gets or sets whether this is the global / system context.
+        /// </summary>
+        bool IsGlobal { get; set; }
+        SecurityContext_I Security { get; set; } 
+
+        
+    }
+```
+
+The following is our standard class definition for a context as of the time of writing.
+
+```csharp
+/// <summary>
+    /// Represents a context that can be passed around from one method call to the next in a layered solution.
+    /// </summary>
+    /// <remarks>There is a lot of debate about whether to use context objects or singletons.  It really comes down to two things: speed and how many packages you are linking.  </remarks>
+    public class Context:Context_I
+    {
+        public long Id { get; set; }
+
+        public object SyncRoot { get; set; } = new object();
+        public bool IsGlobal { get; set; }
+        public SecurityContext_I Security { get; set; } = new SecurityContext();
+        
+        public TransactionContext_I Transaction { get; set; }
+    }
+```
+
 # References
 * [Pass Around Ginormous Context Objects](http://misko.hevery.com/2008/10/27/pass-around-ginormous-context-objects/)
 * [Context Object - A Design Pattern for Efficient Information Sharing across Multiple System Layers](https://www.dre.vanderbilt.edu/~schmidt/PDF/Context-Object-Pattern.pdf)
