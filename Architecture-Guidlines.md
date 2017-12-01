@@ -6,7 +6,7 @@ The purpose of this page is how to put all the design patterns together to actua
 
 # Library Structure
 
-##Have a framework library
+## Have a framework library
 
 The first thing a solution needs is to have a library that can contain the basic of the basic code.  
 
@@ -34,7 +34,7 @@ For more information on why context objects are incorporated into the applicatio
 
 ### The X Class
 
-##Have a library that puts it all together
+## Have a library that puts it all together
 
 The Evooblics "top level" base library is named E01D.
 
