@@ -1,6 +1,6 @@
-#Introduction
+# Introduction
 ## Pattern Name
-##Pattern Type
+## Pattern Type
 
 Architecture
 
