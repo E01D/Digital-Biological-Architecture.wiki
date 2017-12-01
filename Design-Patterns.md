@@ -1,35 +1,37 @@
 # Patterns
 
-This article outlines the various patterns that are discussed in this architecture wiki.
-* Creational Patterns
-  * Abstract Factory
-  * Builder
-  * Factory Method
-  * Prototype
-  * Singleton
-* Behavioral Patterns
-  * Chain of Responsibility
-  * Command
-  * Interpreter
-  * Iterator
-  * Mediator
-  * Memento
-  * Observer
-  * State
-  * Strategy
-  * Template Method
-  * Visitor
-* Structural Patterns - Patterns dealing with the structural composition of classes
-  * Adapter
-  * Bridge
-  * Composite
-  * Decorator
-  * Facade
-  * Flyweight
-  * Proxy
-  * [Context Object](https://github.com/E01D/Architecture/wiki/Pattern:-Context-Objects)
-  * Id 
-  * Poco
+This article outlines the various patterns that are discussed in this architecture wiki.  They are broken down into two broad categories 
+* Level 1 - General Patterns
+  * Creational Patterns
+    * Abstract Factory
+    * Builder
+    * Factory Method
+    * Prototype
+    * Singleton
+  * Behavioral Patterns
+    * Chain of Responsibility
+    * Command
+    * Interpreter
+    * Iterator
+    * Mediator
+    * Memento
+    * Observer
+    * State
+    * Strategy
+    * Template Method
+    * Visitor
+  * Structural Patterns - Patterns dealing with the structural composition of classes
+    * Adapter
+    * Bridge
+    * Composite
+    * Decorator
+    * Facade
+    * Flyweight
+    * Proxy
+    * [Context Object](https://github.com/E01D/Architecture/wiki/Pattern:-Context-Objects)
+    * Id 
+    * Poco
+* Level 2 - Comprehensive Patterns
 * ACID
 * BASE
 
