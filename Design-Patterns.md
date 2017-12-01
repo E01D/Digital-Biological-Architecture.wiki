@@ -15,6 +15,10 @@ This article outlines the various patterns that are discussed in this architectu
   * Mediator
   * Memento
   * Observer
+  * State
+  * Strategy
+  * Template Method
+  * Visitor
 * Structural Patterns - Patterns dealing with the structural composition of classes
   * Adapter
   * Bridge
