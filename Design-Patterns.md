@@ -3,6 +3,7 @@
 This article outlines the various patterns that are discussed in this architecture wiki.
 * ACID
 * BASE
+* Id Pattern
 * Object Context
 
 # References
