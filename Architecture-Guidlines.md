@@ -26,8 +26,8 @@ The Evobolics base library is the E01D.Framework. It contains the following feat
 
 The two 
 * Security Information
- * User Information
- * Token (e.g. JWT token)
+  * User Information
+  * Token (e.g. JWT token)
 * Transaction information
 
 For more information on why context objects are incorporated into the application, please see the article discussing the Context Object Pattern. 
