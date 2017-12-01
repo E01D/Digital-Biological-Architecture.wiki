@@ -1,0 +1,25 @@
+# Introduction
+
+# Guidelines
+
+## Naming
+
+### Variable Names
+
+### Field Names
+
+#### Private
+
+#### Public
+
+### Parameter Names
+
+### Class Names
+
+### Interfaces Names
+
+There are two choices here. 
+
+The standard is start the interface name with an I and then spell out the rest of the name.  For example IContext.  This is prefered by most .NET developers as it is the standard Microsoft way of doing things.  The negative here is that all the interfaces in a namespace are not alphabetically next to their class names and it makes it hard to determine when building out an architecture if the interface is present or not for a concept without scrolling.  
+
+The second way is to spell out the name of the interface end the interface name with an _I suffix.  For example Context_I.  This method keeps the interface name next to the class name in the solution explorer and the file system without any addins to visual studio.  
