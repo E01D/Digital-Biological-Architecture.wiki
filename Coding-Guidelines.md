@@ -7,7 +7,7 @@
 ### Variable Names
 
 ```csharp
-args
+xyz
 ```
 
 ### Field Names
@@ -21,12 +21,20 @@ _APrivateField
 #### Public
 
 ```csharp
-_APublicField
+APublicField
 ```
 
 ### Parameter Names
 
+```csharp
+args
+```
+
 ### Class Names
+
+```csharp
+ThisIsMyClass
+```
 
 ### Interfaces Names
 
