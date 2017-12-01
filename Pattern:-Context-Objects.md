@@ -45,6 +45,10 @@ Need to pass around security information
 * Store on the thread (not recommended)
 * Place the context on all created objects that get passed around that need them (not recommended)
 
+### Do not use them at all
+
+Context objects should generally not be used for most pieces of functionality that do not involve security or database operations.  They really should only be introduced when a solution is composed of multiple layers. 
+
 ### Pass around only a long identifier
 
 ```csharp
