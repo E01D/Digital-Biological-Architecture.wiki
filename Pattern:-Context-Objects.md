@@ -24,7 +24,7 @@ Minimizing changing of method parameters.
 
 ## Aliases
 
-None Known
+No known aliases for this pattern are known at this time.
 
 
 # Pattern
