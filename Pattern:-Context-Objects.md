@@ -52,6 +52,22 @@ Need to pass around security information
 
 Context objects should generally not be used for most pieces of functionality that do not involve security or database operations.  They really should only be introduced when a solution is composed of multiple layers. 
 
+```csharp
+public int Add(int a, int b)
+{
+     return a+b;
+}
+```
+
+```csharp
+public int Add(Context_I context, int a, int b)
+{
+     /// Do you really need to pass the context to a basic mathematical function? No.
+
+     return a+b;
+}
+```
+
 ### Pass around only a long identifier
 
 ```csharp
