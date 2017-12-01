@@ -1,6 +1,9 @@
 # Patterns
 
 This article outlines the various patterns that are discussed in this architecture wiki.
+* ACID
+* BASE
+* Object Context
 
 # References
 
