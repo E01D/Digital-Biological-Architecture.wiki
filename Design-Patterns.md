@@ -3,7 +3,7 @@
 This article outlines the various patterns that are discussed in this architecture wiki.  They are broken down into two broad categories 
 * Level 1 - General Patterns
   * Creational Patterns
-    * Abstract Factory
+    * [Abstract Factory](https://github.com/E01D/Architecture/wiki/Pattern:-Abstract-Factory)
     * Builder
     * Factory Method
     * Prototype
