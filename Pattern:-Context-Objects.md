@@ -24,7 +24,7 @@ Minimizing changing of method parameters.
 
 ## Aliases
 
-No known aliases for this pattern are known at this time.
+This pattern is also known as the Ambient Context and Scope patterns.  
 
 
 # Pattern
