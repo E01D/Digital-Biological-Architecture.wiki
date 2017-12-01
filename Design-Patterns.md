@@ -1,6 +1,8 @@
 # Patterns
 
 This article outlines the various patterns that are discussed in this architecture wiki.
+* Creational Patterns
+* Behavioral Patterns
 * Structural Patterns
   * Adapter
   * [Context Object](https://github.com/E01D/Architecture/wiki/Pattern:-Context-Objects)
@@ -14,6 +16,8 @@ This article outlines the various patterns that are discussed in this architectu
 * Twin
 * Value-Object
 * Visitor
+* Logic API Pattern
+* Data API Pattern
 
 
 
