@@ -1,6 +1,8 @@
-# Pattern Name
-Pattern Type
-This is an architecture pattern.
+#Introduction
+## Pattern Name
+##Pattern Type
+
+Architecture
 
 Not a fan for foreach.  I perfer an iterator.  
 # Motivations
@@ -63,4 +65,8 @@ You do not want your base framework not to depend on any collection library like
             return X.Instance.Collections.Remove(collection, objectToRemove);
         }
     }
+```
+
+```csharp
+
 ```
