@@ -24,7 +24,7 @@ The Evobolics base library is the E01D.Framework. It contains the following feat
 
 ### Context Objects
 
-The two most important things that a context can provide are:
+Any major framework should have the idea of a client server architecture and need to handling layering of calls.   The use of contexts go a long way of setting up a solution for success when used correctly.  The two most important things that a context can provide are:
 * Security Information
   * User Information
   * Token (e.g. JWT token)
