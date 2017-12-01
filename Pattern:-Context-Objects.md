@@ -50,7 +50,7 @@ Need to pass around security information
 The Evobolics modules do use the context pattern with the caveat that it is only used for logic and data layer classes.  All code that does not need to access transaction information, security information, or database contexts does not touch this pattern.  The context interface Context_I is declared in our base framework library so that very few objects can be added to it by default.  An interface though is used by all the methods to allow for it to be extended as necessary.  It was chosen to be passed around the logic and data layers for speed concerns.  It also allows for context like operations to exist without having to have a Inversion of Control container instigated first.  
 
 ```csharp
-public interface Context_I:Id_I
+    public interface Context_I:Id_I
     {
         /// <summary>
         /// Gets or sets the current transaction that is associated with the context.  
@@ -76,7 +76,7 @@ public interface Context_I:Id_I
 The following is our standard class definition for a context as of the time of writing.
 
 ```csharp
-/// <summary>
+    /// <summary>
     /// Represents a context that can be passed around from one method call to the next in a layered solution.
     /// </summary>
     /// <remarks>There is a lot of debate about whether to use context objects or singletons.  It really comes down to two things: speed and how many packages you are linking.  </remarks>
