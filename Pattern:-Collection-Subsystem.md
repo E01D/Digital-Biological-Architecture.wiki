@@ -1,12 +1,30 @@
 # Introduction
+
 ## Pattern Name
+
+Collection Subsystem 
+
+## Aliases
+
 ## Pattern Type
 
-Architecture
+Level 2 - Comprehensive - Base Systems
 
-Not a fan for foreach.  I perfer an iterator.  
-# Motivations
-You do not want your base framework not to depend on any collection library like System.Collections
+## Intent
+
+Provide a comprehensive subsystem that can be used to interface with any participating collection without any knowledge of the underlying collection implementation.  
+
+## Motivation
+
+The first major reason for establishing this pattern is the goal of the framework library to be as low level as possible. It is preferred that the framework library not have to implement any collections, and instead free up the collection libraries to reference the framework library.  But since there are needs for collections within the framework library, an example being storing errors on a operation result, the concept of a collection does need to be introduced into the framework.  In addition to the interface, some basic functionality for adding, removing, and enumerating through the items is useful to provide a basic working implementation.  
+
+The second reason is the general goal of this framework to [keep models separate from the methods]() that operate on them.  When I first started coding the for-each statement seemed like a nice way to simplify a for loop.  But the compiler requires the need to have any collection implement the IEnumerable interface to use the for-each keyword.  This is a problem because the IEnumerable interface requires keeping state and defining operators to operate upon that state in the same class.  This requriement has turned me off from wanting to use the IEnumerable interface.  
+
+
+# Pattern
+
+# Evobolics' Implementation
+
 
 ```csharp
     public interface Collection_I:Id_I
