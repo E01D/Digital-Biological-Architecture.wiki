@@ -4,10 +4,10 @@ This article outlines the various patterns that are discussed in this architectu
 * Level 1 - General Patterns
   * Creational Patterns
     * [Abstract Factory](https://github.com/E01D/Architecture/wiki/Pattern:-Abstract-Factory)
-    * Builder
-    * Factory Method
-    * Prototype
-    * Singleton
+    * [Builder](https://github.com/E01D/Architecture/wiki/Pattern:-Builder)
+    * [Factory Method]()
+    * [Prototype]()
+    * [Singleton]()
   * Behavioral Patterns
     * Chain of Responsibility
     * Command
