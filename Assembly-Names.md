@@ -1,0 +1,1 @@
+This discusses how assembly names should be named
