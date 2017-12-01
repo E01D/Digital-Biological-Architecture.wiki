@@ -18,5 +18,4 @@ Need to pass around security information
 
 # References
 * [Pass Around Ginormous Context Objects](http://misko.hevery.com/2008/10/27/pass-around-ginormous-context-objects/)
-
-References
+* [Context Object - A Design Pattern for Efficient Information Sharing across Multiple System Layers](https://www.dre.vanderbilt.edu/~schmidt/PDF/Context-Object-Pattern.pdf)
