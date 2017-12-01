@@ -8,6 +8,14 @@ Some of the questions that are approached by this article include:
 * What pieces are needed and at what level?
 * Should as an architect I be concerned with speed or functionality first?
 
+# Getting off the Ground
+
+## Speed or Functionality
+As a developer, you should be focused on functionality first while keeping speed in mind.  If the code is fast, but does not work and accomplish anything, than it is worthless.  The opposite is not true.  Thus when designing a system and you are typing code that is inefficient, try not to worry about it on the first pass.  
+
+## Managers
+A note to managers.  It is possible you are going to want everything yesterday and you are going to expect that as developers that they can write the entire system in one pass.  Please do not take either of these mindsets.  They are wrong.  The first will burn out your team.  The second means you are afraid of change and are pressuring your developers to code everything perfectly the first pass.  Do you write English papers without drafts?  No.  So please do not expect your developers to not do the same.
+
 
 # Library Naming
 
