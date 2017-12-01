@@ -1,5 +1,8 @@
 # Introduction
 
+## Pattern Name
+
+Context Object
 
 ## Problem(s)
 
