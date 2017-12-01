@@ -5,10 +5,23 @@ The purpose of this page is how to put all the design patterns together to actua
 # Library Naming
 
 # Library Structure
-## Have a framework library
-The first thing a solution needs is to have a 
+##Have a framework library
+The first thing a solution needs is to have a library that can contain the basic of the basic code.  
+
+The Evobolics base library is the E01D.Framework. It contains the following features.
+* Context
+* Exceptions
+* The X Class
+
+### Context Objects
+
+For more information on why context objects are incorporated into the application, please see the article discussing the Context Object Pattern
+
+### The X Class
 
 ##Have a library that puts it all together
+
+The Evooblics "top level" base library is named E01D.
 
 ## Keep functionalty and models separate
 
