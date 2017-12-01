@@ -4,6 +4,25 @@
 
 # Pattern
 
+## Problem(s)
+
+Tracking client and server relationship.
+Who am I talking to on the other end of the call. 
+
+Examples include HTTP.
+
+The context problem helps solve four different problems.  
+
+
+
+Providing security information to calls.  
+
+
+
+Keeping track of transaction information.  
+
+Minimizing changing of method parameters.  
+
 ## When and When Not to Use
 
 Need to pass around security information
