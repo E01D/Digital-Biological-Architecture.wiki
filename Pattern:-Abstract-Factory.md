@@ -1,0 +1,1 @@
+Pattern: Abstract Factory
