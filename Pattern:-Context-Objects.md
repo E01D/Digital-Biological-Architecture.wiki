@@ -45,6 +45,16 @@ Need to pass around security information
 * Store on the thread (not recommended)
 * Place the context on all created objects that get passed around that need them (not recommended)
 
+### Pass around only a long identifier
+
+```csharp
+
+public static void Add(long contextId, Role_I role)
+{
+    context = X.GetContext(contextId);
+}
+```
+
 # Evobolics' Approach
 
 The Evobolics modules do use the context pattern with the caveat that it is only used for logic and data layer classes.  All code that does not need to access transaction information, security information, or database contexts does not touch this pattern.  The context interface Context_I is declared in our base framework library so that very few objects can be added to it by default.  An interface though is used by all the methods to allow for it to be extended as necessary.  It was chosen to be passed around the logic and data layers for speed concerns.  It also allows for context like operations to exist without having to have a Inversion of Control container instigated first.  
