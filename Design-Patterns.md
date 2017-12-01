@@ -4,7 +4,7 @@ This article outlines the various patterns that are discussed in this architectu
 * ACID
 * BASE
 * Id Pattern
-* Object Context
+* [https://github.com/E01D/Architecture/wiki/Pattern:-Context-Objects](Context Object)
 
 # References
 
