@@ -8,10 +8,10 @@ CompanyName.ConceptHierarchy.(n levels).Partition
 
 Here are some names of assemblies used by Evobolics:
 
-E01D
-E01D.Framework
-E01D.Base.Security.Api
-E01D.Base.Security.Models
+* E01D
+* E01D.Framework
+* E01D.Base.Security.Api
+* E01D.Base.Security.Models
 
 # Library Structure
 
