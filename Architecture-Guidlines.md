@@ -24,7 +24,7 @@ The Evobolics base library is the E01D.Framework. It contains the following feat
 
 ### Context Objects
 
-The two 
+The two most important things that a context can provide are:
 * Security Information
   * User Information
   * Token (e.g. JWT token)
