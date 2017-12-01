@@ -1,11 +1,20 @@
 # Patterns
 
 This article outlines the various patterns that are discussed in this architecture wiki.
+* Structural Patterns
+  * Adapter
+  * [Context Object](https://github.com/E01D/Architecture/wiki/Pattern:-Context-Objects)
+  * Id 
+  * Poco
 * ACID
 * BASE
-* [Context Object](https://github.com/E01D/Architecture/wiki/Pattern:-Context-Objects)
-* Id 
-* Poco 
+
+* Thread Local Storage (TLS)
+* Teolerant Reader 
+* Twin
+* Value-Object
+* Visitor
+
 
 
 # References
