@@ -2,6 +2,12 @@
 
 The purpose of this page is how to put all the design patterns together to actually build a solution that does not collapse under its own weight.  
 
+Some of the questions that are approached by this article include:
+* How can a large reusable client-server system be designed?
+* How do you instigate and boot a system?
+* What pieces are needed and at what level?
+
+
 # Library Naming
 
 CompanyName.ConceptHierarchy.(n levels).Partition
