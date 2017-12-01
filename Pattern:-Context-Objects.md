@@ -4,6 +4,10 @@
 
 Context Object
 
+## Aliases
+
+Ambient Context, Scope 
+
 ## Motivation / Forces
 
 Tracking client and server relationship.
@@ -25,9 +29,7 @@ Minimizing changing of method parameters.
 
 
 
-## Aliases
-
-This pattern is also known as the Ambient Context and Scope patterns.  
+  
 
 
 # Pattern
