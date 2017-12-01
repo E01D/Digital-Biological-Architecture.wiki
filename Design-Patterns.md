@@ -1,6 +1,6 @@
 # Patterns
 
-This article outlines the various patterns that are discussed in this architecture wiki.  They are broken down into two broad categories 
+This article outlines the various patterns that are discussed in this architecture wiki.  They are broken down into two broad categories.  The first ones are general patterns that can be applied across most solutions.  The second set of patterns are comprehensive and build upon each other and the general patterns, to provide a solid basis for building a computational system.
 * Level 1 - General Patterns
   * Creational Patterns
     * [Abstract Factory](https://github.com/E01D/Architecture/wiki/Pattern:-Abstract-Factory)
