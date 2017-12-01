@@ -1,9 +1,6 @@
 # Introduction
 
 
-
-# Pattern
-
 ## Problem(s)
 
 Tracking client and server relationship.
@@ -23,13 +20,24 @@ Keeping track of transaction information.
 
 Minimizing changing of method parameters.  
 
-## When and When Not to Use
 
-Need to pass around security information
+
+## Aliases
+
+None Known
+
+
+# Pattern
+
+
 
 ## Dos and Dont's
 * Do not pass around huge objects that require a large amount of instantiation to use. 
 * Should only be used when  
+
+## When and When Not to Use
+
+Need to pass around security information
 
 ## Alternatives
 * Do not use them at all
