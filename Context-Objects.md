@@ -1,5 +1,7 @@
 # Introduction
 
+
+
 # Pattern
 
 ## When and When Not to Use
@@ -7,7 +9,8 @@
 Need to pass around security information
 
 ## Dos and Dont's
-* Do not pass around huge objects that require a large amount of instantiation to use.  
+* Do not pass around huge objects that require a large amount of instantiation to use. 
+* Should only be used when  
 
 ## Alternatives
 * Do not use them at all
@@ -15,6 +18,9 @@ Need to pass around security information
 * Store on the thread (not recommended)
 * Place the context on all created objects that get passed around that need them (not recommended)
 
+## Evobolics Approach
+
+The Evobolics modules do use the context pattern with the caveat that it is only used for logic and data layer classes.  All code that does not need to access transaction information, security information, or database contexts does not touch this pattern.  The context interface Context_I is declared in our base framework library so that very few objects can be added to it by default.  An interface though is used by all the methods to allow for it to be extended as neccesssary.  It was chosen to be passed around the logic and data layers for speed concerns.  It also allows for context like operations to exist without having to have a Inversion of Control container instigated first.  
 
 # References
 * [Pass Around Ginormous Context Objects](http://misko.hevery.com/2008/10/27/pass-around-ginormous-context-objects/)
