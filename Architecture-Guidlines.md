@@ -6,6 +6,7 @@ Some of the questions that are approached by this article include:
 * How can a large reusable client-server system be designed?
 * How do you instigate and boot a system?
 * What pieces are needed and at what level?
+* Should as an architect I be concerned with speed or functionality first?
 
 
 # Library Naming
