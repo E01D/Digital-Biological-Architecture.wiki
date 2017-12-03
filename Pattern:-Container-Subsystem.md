@@ -2,7 +2,7 @@
 
 ## Pattern Name
 
-Collection Subsystem 
+Container Subsystem
 
 ## Aliases
 
