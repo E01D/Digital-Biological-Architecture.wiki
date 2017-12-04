@@ -28,26 +28,10 @@ Here are the five parts:
 The following is the general specification used.
 
 Level 0: Root (not company name)
-
-Level 1:
-Coding.Code
-Coding.Resources
-Testing.Tests
-Testing.Code
-
-Level 2:
-Models
-Api
-Exts
-Domains
-Enums
-Attributes
-
-Level 3:
-E01D / Company Name
-
-Level 4:
-Finally what is it.
+Level 1: Coding.Code, Coding.Resources, Testing.Tests, or Testing.Code
+Level 2: Models, Api, Exts, Domains, Enums, Attributes
+Level 3: E01D / Company Name
+Level 4: Finally what is it.
 
 ### Variable Names
 
