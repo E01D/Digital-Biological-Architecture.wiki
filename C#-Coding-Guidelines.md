@@ -27,8 +27,7 @@ Here are the five parts:
 
 The following is the general specification used.
 
-Level 0
-Root (not company name)
+Level 0: Root (not company name)
 
 Level 1:
 Coding.Code
