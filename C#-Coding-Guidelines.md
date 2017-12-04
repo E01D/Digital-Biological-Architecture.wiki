@@ -6,6 +6,8 @@ These are helpful guidelines for a team to follow when working with C# projects 
 
 ## Naming Conventions
 
+### Namespaces
+
 ### Variable Names
 
 ```csharp
