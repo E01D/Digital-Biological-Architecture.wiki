@@ -6,6 +6,10 @@ These are helpful guidelines for a team to follow when working with C# projects 
 
 ## Naming Conventions
 
+
+
+### Namespaces
+
 Disclaimer: This is something that is very much team driven.  
 
 Level 0
@@ -30,8 +34,6 @@ E01D / Company Name
 
 Level 4:
 Finally what is it.
-
-### Namespaces
 
 ### Variable Names
 
