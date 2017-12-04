@@ -24,3 +24,5 @@ To date, most projects keep the test cases in separate assembly from which is be
 ### Most members should be publicly visible
 
 This library is designed with change and refactoring in mind.  Thus using non-public visibility modifiers is another reason to have to refactor code.  And frankly, it can be very annoying when working on large projects not having access to a member because one developer choose to make it internal, protected, or private and then having to go through the process of having to touch all the places needed to in the code base to expose it.  Yes, visibility modifiers are helpful in maintaining abstractions, the same can almost always be done with interfaces, good coding, and naming practices.  Given that most models in this solution are  models are in a separate assembly from their methods that act upon them, it 
+
+# Solution Structure and Assemblies
