@@ -6,6 +6,31 @@ These are helpful guidelines for a team to follow when working with C# projects 
 
 ## Naming Conventions
 
+Disclaimer: This is something that is very much team driven.  
+
+Level 0
+Root (not company name)
+
+Level 1:
+Coding.Code
+Coding.Resources
+Testing.Tests
+Testing.Code
+
+Level 2:
+Models
+Api
+Exts
+Domains
+Enums
+Attributes
+
+Level 3:
+E01D / Company Name
+
+Level 4:
+Finally what is it.
+
 ### Namespaces
 
 ### Variable Names
