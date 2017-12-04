@@ -6,8 +6,6 @@ These are helpful guidelines for a team to follow when working with C# projects 
 
 ## Naming Conventions
 
-
-
 ### Namespaces
 
 Namespace structure is something that is extremely team and solution driven.  Traditionally, namespaces start with the names of the company, followed by the name of the product, and then are structured based on how the the development team structures the code.  Here at Evobolics, we use a slightly different pattern.  We start all of our namespaces with "Root", and then tack one of four sub namespaces for what type of files are being developed.  The next level specify what type of code is contained in the sub folders.  The company name is appended next.  Finally, the remainder of the namespace follows how the code is structured.  This structure is used to reduce the amount of refactoring that needed and helps keep the methods (APIs) separate from the models to enable evolvable code.  In addition, it enables code from multiple different organizations exist under one umbrella since the company name is not the root name.  Last, the test cases can reside in the same assembly, being split off from the rest of the code through the Testing.Tests namespace.  This allows for the test cases to be exist within the same assembly and for the test cases to be mirrored from the Coding.Code namespace.
@@ -85,6 +83,10 @@ The second way is to spell out the name of the interface end the interface name 
 ```csharp
 InterfaceName_I
 ```
+
+## Type Guidelines
+
+## Member Guidelines
 
 # References
 
