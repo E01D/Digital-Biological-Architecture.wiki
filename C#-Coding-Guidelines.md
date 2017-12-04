@@ -10,7 +10,22 @@ These are helpful guidelines for a team to follow when working with C# projects 
 
 ### Namespaces
 
-Disclaimer: This is something that is very much team driven.  
+Namespace structure is something that is extremely team and solution driven.  Traditionally, namespaces start with the names of the company, followed by the name of the product, and then are structured based on how the the development team structures the code.  Here at Evobolics, we use a slightly different pattern.  We start all of our namespaces with "Root", and then tack one of four sub namespaces for what type of files are being developed.  The next level specify what type of code is contained in the sub folders.  The company name is appended next.  Finally, the remainder of the namespace follows how the code is structured.  This structure is used to reduce the amount of refactoring that needed and helps keep the methods (APIs) separate from the models to enable evolvable code.  In addition, it enables code from multiple different organizations exist under one umbrella since the company name is not the root name.  Last, the test cases can reside in the same assembly, being split off from the rest of the code through the Testing.Tests namespace.  This allows for a test case to be written for every file in the Coding.Code namespace, and both exists within the same assembly.  
+
+Here is an example of a namespace used in Evobolics projects:
+
+Root.Coding.Code.Models.Contextual
+
+Here are the five parts:
+* Level 0 - Root
+* Level 1 - Coding.Code
+* Level 2 - Models
+* Level 3 - Company Name
+* Level 4 - Contextual
+
+
+
+The following is the general specification used.
 
 Level 0
 Root (not company name)
