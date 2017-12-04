@@ -19,4 +19,8 @@ The laws of information do not change from project to project, and thus neither 
 
 ### Keep the assemblies tests with the assemblies
 
+To date, most projects keep the test cases in separate assembly from which is being tested.  While this can help keep assemblies smaller in size, it just makes for more assemblies in a solution, and it prevents the test cases from being delivered with code.  In most business solutions this is fine, but with library designed to change post deployment, it is important that that the test libraries go with the code.  
+
 ### Most members should be publicly visible
+
+This library is designed with change and refactoring in mind.  Thus using non-public visibility modifiers is another reason to have to refactor code.  And frankly, it can be very annoying when working on large projects not having access to a member because one developer choose to make it internal, protected, or private and then having to go through the process of having to touch all the places needed to in the code base to expose it.  Yes, visibility modifiers are helpful in maintaining abstractions, the same can almost always be done with interfaces, good coding, and naming practices.  Given that most models in this solution are  models are in a separate assembly from their methods that act upon them, it 
