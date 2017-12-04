@@ -17,14 +17,12 @@ Here is an example of a namespace used in Evobolics projects:
 Root.Coding.Code.Models.Contextual
 ```
 
-Here are the five parts:
+Here is the above namespace broken down into the five parts:
 * Level 0 - Root
 * Level 1 - Coding.Code
 * Level 2 - Models
 * Level 3 - Company Name
 * Level 4 - Contextual
-
-
 
 The following is the general specification used.
 
