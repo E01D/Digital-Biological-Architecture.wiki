@@ -34,7 +34,7 @@ This article outlines the various patterns that are discussed in this architectu
     * Poco
 * Level 2 - Framework Patterns
   * Base
-    * Container 
+    * [Container](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Container)
     * Contextual 
     * Equality
     * Hash-code
