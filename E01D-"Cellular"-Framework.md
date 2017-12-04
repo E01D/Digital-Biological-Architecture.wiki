@@ -1,6 +1,6 @@
 # Introduction
 
-The general purpose of this framework
+The general purpose of this project is to provide a general framework to build business systems upon.  It is the hope that as this general framework matures, it will become the basis for a working software "cell."
 
 ## Goals
 
