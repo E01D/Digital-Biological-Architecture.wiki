@@ -1,5 +1,7 @@
 # Introduction
 
+The general purpose of this framework
+
 ## Goals
 
 Goals:
