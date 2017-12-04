@@ -15,6 +15,8 @@ It is very hard to create evolving code and have it able to be changeable in mem
 
 ### Provide a consistent base from which to build business systems
 
+The laws of information do not change from project to project, and thus neither do the standard needs of most business applications.  While the .NET Framework provides one the cleanest libraries upon which to build systems, when it comes to business systems, a slightly "wider" foundation is needed.  
+
 ### Keep the assemblies tests with the assemblies
 
 ### Most members should be publicly visible
