@@ -14,7 +14,7 @@ There are no known aliases for this pattern.
 
 ## Intent
 
-Provide a comprehensive subsystem that can be used to interface with any participating collection without any knowledge of the underlying collection implementation.  
+Provide a architecture methodology that can enable actors to interface with collections implementing the Container_I interface without any knowledge of the underlying collection implementation.  
 
 ## Motivation
 
