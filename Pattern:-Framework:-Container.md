@@ -23,7 +23,41 @@ The second reason is the general goal of this framework to [keep models separate
 
 # Pattern
 
+## Interface
+The pattern's "interface" dictates three major methods should be implemented by the container pattern.  
+### Add
+```csharp
+container.Add<T>(T obj)
+```
+
+
+### Enumerate
+
+```csharp
+container.Enumerate<T>(T obj, Action<T> action)
+```
+
+### Foreach
+
+```csharp
+container.Foreach<T>(T obj, Action<T> action)
+```
+
+### Remove
+
+This method should remove the object if it exists in the container.
+
+```csharp
+container.Remove<T>(T obj)
+```
+
 # Evobolics' Implementation
+
+
+
+## Attributes
+
+
 
 
 ```csharp
