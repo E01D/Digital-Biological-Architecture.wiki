@@ -10,7 +10,7 @@ There are no known aliases for this pattern.
 
 ## Pattern Type
 
-Level 2 - Framework - Base Systems
+Level 2: Framework - Base
 
 ## Intent
 
