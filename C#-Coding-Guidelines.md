@@ -86,6 +86,12 @@ InterfaceName_I
 
 ## Type Guidelines
 
+### A Type Should Have a Single Purpose
+
+### A Single Type Declaration Should Exists Per File (In General)
+
+The only exception to this rule should be when declaring a non-generic and a generic version of the same type in the same file.  For instance, lets say you have a result class.  The result could be just a boolean value of whether or not the operation is successful, or it could return a data value.  The version of the type that returns the data value could be generic, and the one that does not 
+
 ## Member Guidelines
 
 # References
