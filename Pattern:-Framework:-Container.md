@@ -10,7 +10,7 @@ There are no known aliases for this pattern.
 
 ## Pattern Type
 
-Level 2: Framework - Base
+[Level 2: Framework - Base](https://github.com/E01D/Architecture/wiki/Design-Patterns)
 
 ## Intent
 
