@@ -25,7 +25,24 @@ The second reason is the general goal of this framework to [keep models separate
 
 # Pattern
 
-## Interface
+## Container_I Interface
+
+```csharp
+
+    public interface Container_I:Typed_I
+    {
+        
+    }
+
+    public interface Container_I<T>: Container_I
+    {
+
+    }
+```
+
+## Container Attributes
+
+## Method Interface
 The pattern's "interface" dictates four major methods should be implemented by the container pattern.  
 ### Add
 
