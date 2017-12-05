@@ -24,8 +24,11 @@ The second reason is the general goal of this framework to [keep models separate
 # Pattern
 
 ## Interface
-The pattern's "interface" dictates three major methods should be implemented by the container pattern.  
+The pattern's "interface" dictates four major methods should be implemented by the container pattern.  
 ### Add
+
+This method should add an item to the container.
+
 ```csharp
 container.Add<T>(T obj)
 ```
@@ -33,11 +36,15 @@ container.Add<T>(T obj)
 
 ### Enumerate
 
+
+
 ```csharp
 container.Enumerate<T>(T obj, Action<T> action)
 ```
 
 ### Foreach
+
+This is here only to make code more readable.   When this method called, it should do the same as the Enumerate method.
 
 ```csharp
 container.Foreach<T>(T obj, Action<T> action)
