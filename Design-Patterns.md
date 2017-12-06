@@ -38,7 +38,7 @@ This article outlines the various patterns that are discussed in this architectu
     * Contextual 
     * Equality
     * Hash-code
-    * Identification
+    * [Identification](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Identification)
     * Setting
     * Transactional
     * Typal
