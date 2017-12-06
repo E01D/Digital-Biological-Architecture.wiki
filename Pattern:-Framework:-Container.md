@@ -14,7 +14,7 @@ There are no known aliases for this pattern.
 
 ## Intent
 
-Provide an architecture methodology to actors to interface with collections implementing the Container_I interface in an algorithmic general manner.
+Provide an architecture methodology to actors to interface with collections in an algorithmic general manner via the Container_I interface.
 
 ## Motivation
 
