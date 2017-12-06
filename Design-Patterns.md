@@ -39,9 +39,9 @@ This article outlines the various patterns that are discussed in this architectu
     * [Equality](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Equality)
     * [Hash-coding](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Hashcoding)
     * [Identification](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Identification)
-    * [Setting]
-    * [Transactional]
-    * [Typal]
+    * [Setting](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Setting)
+    * [Transactional](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Transactional)
+    * [Typal](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Typal)
 * ACID
 * BASE
 
