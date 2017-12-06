@@ -35,9 +35,9 @@ This article outlines the various patterns that are discussed in this architectu
 ## Level 2 - Framework Patterns
   * Base
     * [Container](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Container)
-    * [Contextual]
-    * [Equality]
-    * [Hash-coding]
+    * [Contextual](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Contextual)
+    * [Equality](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Equality)
+    * [Hash-coding](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Hashcoding)
     * [Identification](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Identification)
     * [Setting]
     * [Transactional]
