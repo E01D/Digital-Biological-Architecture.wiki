@@ -149,3 +149,4 @@ container.Remove<T>(T obj)
 ```csharp
 
 ```
+## Collections Implementing this Pattern
