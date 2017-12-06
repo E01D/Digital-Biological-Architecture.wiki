@@ -2,7 +2,7 @@
 
 This article outlines the various patterns that are discussed in this architecture wiki.  They are broken down into two broad categories.  The first set are general patterns that can be applied across most solutions.  These are the patterns that are most talked about in literature today.  The second set are framework patterns which are used to provide a solid basis for building evolvable systems.  While the .NET framework provides a lot of general libraries, through experience, a slightly more solid and adaptable foundation is needed to build enterprise ready systems. 
 
-* Level 1 - General Patterns
+## Level 1 - General Patterns
   * Creational Patterns
     * [Abstract Factory](https://github.com/E01D/Architecture/wiki/Pattern:-Abstract-Factory)
     * [Builder](https://github.com/E01D/Architecture/wiki/Pattern:-Builder)
@@ -32,7 +32,7 @@ This article outlines the various patterns that are discussed in this architectu
     * [Context Object](https://github.com/E01D/Architecture/wiki/Pattern:-Context-Objects)
     * Id 
     * Poco
-* Level 2 - Framework Patterns
+## Level 2 - Framework Patterns
   * Base
     * [Container](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Container)
     * Contextual 
