@@ -80,23 +80,45 @@ container.Remove<T>(T obj)
 
 # Evobolics' Implementation
 
+## Model Interface
 
+All collections that want to participate in this pattern should explicitly implement the `Root.Coding.Code.Framework.E01D.Containers.Container_I` interface. 
+
+```csharp
+    public interface Container_I:Typed_I
+    {
+        
+    }
+
+    public interface Container_I<T>: Container_I
+    {
+    }
+```
+
+## Domains
+
+### The X Domain
+
+The standard static class X contains four methods that are mapped to a implementation of the `ContainerApi_I`.  
+
+Using these methods it is possible to enumerate through a collection with just a simple call to X.Enumerate().
+```csharp
+X.Enumerate(collection, action);
+```
+
+### The XContainers Domain
+
+
+## Api
 
 ## Attributes
 
 
 
+## Extension Methods
 
-```csharp
-    public interface Collection_I:Id_I
-    {
-        
-    }
+The quickest way to access the 
 
-    public interface Collection_I<T>: Collection_I
-    {
-    }
-```
 
 ```csharp
     /// <summary>
