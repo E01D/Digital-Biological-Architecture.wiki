@@ -37,6 +37,7 @@ This article outlines the various patterns that are discussed in this architectu
     * [Container](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Container)
     * [Contextual](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Contextual)
     * [Equality](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Equality)
+    * [Framework](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Framework)
     * [Hash-coding](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Hashcoding)
     * [Identification](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Identification)
     * [Setting](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Setting)
