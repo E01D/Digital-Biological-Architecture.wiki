@@ -34,14 +34,20 @@ Minimizing changing of method parameters.
 
 # Pattern
 
+This pattern should be applied when you have state information that needs to be passed down through multiple layered system that is often multi-threaded.  
 
+When implementing this pattern it is important not to declare a context object with a lot of members in assemblies that are at the base of the system.  This is because it causes the base  to become a catch all library instead of just a base library due to all of the neccessary classes that have to be tied to the state.  For instance, if you declare a ```Security``` section in the ```Context```
 
 ## How to Apply
 
 * Do not pass around huge objects that require a large amount of instantiation to use. 
-* Should only be used when  
+* Should only be used when needing to pass around common information to layered calls.
+* Useful in multi-threaded scenarios.
 
-What should not happen with there use is the creation of a large state tree. 
+What should not happen with there use is the creation of a large declared state tree. 
+
+Members on the state object should be declared together, as they force a large number of classes to all be in the same object.  By having a large number of members dec
+
 Given all the methods in an application take a large state tree, then what usually happens is 
 
 ## When and When Not to Use
