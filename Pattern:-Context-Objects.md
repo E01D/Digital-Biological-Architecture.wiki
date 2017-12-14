@@ -42,7 +42,10 @@ Minimizing changing of method parameters.
 
 ## When and When Not to Use
 
-Need to pass around security information
+* Need to pass around security information
+* Pass around transnational information
+  * Keep a list of commit and rollback tasks
+
 
 ## Alternatives
 * Do not use them at all
