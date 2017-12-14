@@ -44,8 +44,12 @@ To enable the security information to move around and still have a base library 
 
 Here is the above code reworked  to keep the base library clean and this code is also contained in the [samples directory.]()
 
-The argument goes that to test a piece of code that takes in a context object, an entire context has to be created.  This argument though is really only valid when testing multiple layers of code together.  F
+The argument goes that to test a piece of code that takes in a context object, an entire context has to be created.  This argument though is really only valid when testing multiple layers of code together.  
 
+As mentioned before, this pattern should generally only be used when dealing with code that is layered.  Using context objects as arguments for library functionality causes a developer to have to create a context object just call a standard library method.  
+
+The approach of using context hosts helps with the test ability problem by encouraging branching. 
+ 
 ## How to Apply
 
 * Do not pass around huge objects that require a large amount of instantiation to use. 
@@ -154,3 +158,4 @@ The following is our standard class definition for a context as of the time of w
 * [Iluwatar's Context Object Pattern](https://github.com/iluwatar/java-design-patterns/issues/233)
 * [Core J2EE Patterns](http://corej2eepatterns.com/ContextObject.htm)
 * [The Ambient Context Design Pattern in .NET](https://aabs.wordpress.com/2007/12/31/the-ambient-context-design-pattern-in-net/)
+* [How to write untestable code](http://misko.hevery.com/2008/07/24/how-to-write-3v1l-untestable-code/)
