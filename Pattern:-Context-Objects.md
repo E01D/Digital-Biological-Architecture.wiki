@@ -36,9 +36,13 @@ Minimizing changing of method parameters.
 
 
 
-## Dos and Dont's
+## How to Apply
+
 * Do not pass around huge objects that require a large amount of instantiation to use. 
 * Should only be used when  
+
+What should not happen with there use is the creation of a large state tree. 
+Given all the methods in an application take a large state tree, then what usually happens is 
 
 ## When and When Not to Use
 
