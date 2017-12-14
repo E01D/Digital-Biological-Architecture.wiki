@@ -49,6 +49,8 @@ The argument goes that to test a piece of code that takes in a context object, a
 As mentioned before, this pattern should generally only be used when dealing with code that is layered.  Using context objects as arguments for library functionality causes a developer to have to create a context object just call a standard library method.  
 
 The approach of using context hosts helps with the test ability problem by encouraging branching. 
+
+Where do you add singletons to the discussion?  What is there argument against?
  
 ## How to Apply
 
