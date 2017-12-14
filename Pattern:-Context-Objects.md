@@ -50,7 +50,7 @@ As mentioned before, this pattern should generally only be used when dealing wit
 
 The approach of using context hosts helps with the test ability problem by encouraging branching. 
 
-Where do you add singletons to the discussion?  What is there argument against?
+Where do you add singletons to the discussion?  What is there argument against?  The issue with singletons is that multiple dictionary lookups have to exists and be maintained.  And often the key to the lookups has to be passed around anyway.  
  
 ## How to Apply
 
