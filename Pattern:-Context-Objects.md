@@ -38,9 +38,7 @@ This pattern should be applied when you have state information that needs to be 
 
 When implementing this pattern it is important not to declare a context object with a lot of members in assemblies that are at the base of the system.  This is because it causes the base  to become a catch all library instead of just a base library due to all of the necessary classes that have to be tied to the state.  For instance, if you declare a ```Security``` section in the ```Context``` class then then that class, and possible  the ```User```, ```Role``` and ```Permission``` classes all have to be declared in the base library as well, or in a library lower than the base.
 
-To explain this problem further, here is a architecture sample of what not to do.  
-
-The code for this sample is located in the [samples directory]().
+To explain this problem further, here is a architecture sample of what not to do, with the code located in the [samples directory]().
 
 To enable the security information to move around and still have a base library that is small in size, the concept of a context host can be applied.  All of the sections of a context, (e.g. security, transactions) can be first put into their own assemblies.  Then each of the assemblies declares a context host interface.  Finally another assembly is created that references the context object, and implements all of the context host interfaces.  Then when some code needs to access the transaction.  The only reason not to do this is when speed is of absolute importance and taking the time to cast the context object to the various contexts host that declare the various properties is too great.
 
