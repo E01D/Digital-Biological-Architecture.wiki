@@ -34,7 +34,20 @@ Minimizing changing of method parameters.
 
 # Pattern
 
-Often times layered business systems, e.g. websites and exposed APIs stems with business and database logic, need to have various pieces of information available when completing a server side call.  This information can include authentication, authorization, transactional, inputs, results and errors that occurred wile making the call.  Passing each these pieces of information as separate parameters in sequence of methods gets tedious really quickly.  Worse, when a new parameter needs to be introduced, all the methods that take in this state information have to be changed.  To prevent numerous parameters from being introduced, and to reduce costly refactoring, a context object can be passed around instead with all of this information organized.  Instead, all of the above information can be grouped together into one context object that This pattern should be applied when you have state information that needs to be passed down through multiple layered system that is often multi-threaded.  
+Often times multi-threaded layered business systems, e.g. websites and exposed APIs  with business and database logic, need to have various pieces of information available and returned when completing a server side call.  This information can include authentication, authorization, transactional state, inputs, results and errors.  Passing each these pieces of information as separate parameters in sequence of methods gets tedious really quickly.  Worse, when a new parameter needs to be introduced, all the methods that take in this state information have to be changed.  To prevent numerous parameters from being introduced, and to reduce costly refactoring, a context object can be passed around instead with all of this information organized.  Instead, all of the above information can be grouped together into one context object that then gets passed around as a single reference.  
+
+Here is an example of sequence of calls that is often found in business systems:
+
+1. Log Call
+1. Authenticate
+1. Authorize
+1. Start Transaction
+1. Do Business Work 1
+1. Do Database Work 1
+1. Do Business Work 2
+1. Do Database Work 2
+1. Stop Transaction with Commit or Rollback (any errors?)
+1. Return Result
 
 When implementing this pattern it is important not to declare a context object with a lot of members in assemblies that are at the base of the system.  This is because it causes the base  to become a catch all library instead of just a base library due to all of the necessary classes that have to be tied to the state.  For instance, if you declare a ```Security``` section in the ```Context``` class then then that class, and possible  the ```User```, ```Role``` and ```Permission``` classes all have to be declared in the base library as well, or in a library lower than the base.
 
