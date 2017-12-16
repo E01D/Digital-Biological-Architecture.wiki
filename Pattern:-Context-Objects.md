@@ -34,9 +34,9 @@ Minimizing changing of method parameters.
 
 # Pattern
 
-Often times multi-threaded layered business systems, e.g. websites and exposed APIs  with business and database logic, need to have various pieces of information available and returned when completing a server side call.  This information can include authentication, authorization, transactional state, inputs, results and errors.  Passing each these pieces of information as separate parameters in sequence of methods gets tedious really quickly.  Worse, when a new parameter needs to be introduced, all the methods that take in this state information have to be changed.  To prevent numerous parameters from being introduced, and to reduce costly refactoring, a context object can be passed around instead with all of this information organized.  Instead, all of the above information can be grouped together into one context object that then gets passed around as a single reference.  
+Often times multi-threaded layered business systems, e.g. websites and exposed APIs  with business and database logic, need to have various pieces of information available and returned when completing a server side call.  This information can include authentication, authorization, transactional state, inputs, results and errors.  Passing each these pieces of information as separate parameters in sequence of methods gets tedious really quickly.  Worse, when a new parameter needs to be introduced, all the methods that take in this state information have to be changed.  To prevent numerous parameters from being introduced, and to reduce costly refactoring, a context object can be passed around instead with all of this information organized.  Instead, all of the above information can be grouped together into one context object that then gets passed around as a single reference.    
 
-Here is an example of sequence of calls that is often found in business systems:
+An series of examples is useful to understand how these various constraints.  Here is an example of sequence of calls that is often found in business systems:
 
 1. Log Call
 1. Authenticate
@@ -64,6 +64,10 @@ As mentioned before, this pattern should generally only be used when dealing wit
 The approach of using context hosts helps with the test ability problem by encouraging branching. 
 
 Where do you add singletons to the discussion?  What is there argument against?  The issue with singletons is that multiple dictionary lookups have to exists and be maintained.  And often the key to the lookups has to be passed around anyway.  
+
+## Alternatives 
+
+Alternatives to using a context object is to use a series of singletons data stores.  But singletons generally require a key to lookup the data, which must be passed around.  The whole point of using the singletons is to prevent having to pass around a key.  Developers can choose to make the key the thread id, but with multi-threaded async code, there is no guarantee that the same thread will always be used for the entire request.  
  
 ## How to Apply
 
