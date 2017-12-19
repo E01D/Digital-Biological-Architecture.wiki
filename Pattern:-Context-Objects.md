@@ -53,6 +53,8 @@ The source code located in the [sample directory](https://github.com/E01D/Archit
 
 The entry point for the sample is the ```Program``` method ```Main```.  All of the logic is located in the [API folder]() and  is accessible off of the static ```X``` class using the [API pattern](https://github.com/E01D/Architecture/tree/master/samples/E01D.Samples.Architecture.ObjectContext1/Api).  All of the models, classes declaring data structures, are in the [Models folder](https://github.com/E01D/Architecture/tree/master/samples/E01D.Samples.Architecture.ObjectContext1/Models).
 
+There are three layers to the application: Web, Business and Data. The Web layer represents the location where a web call would be first received by the system.  The entry method is ```DoWebOp```.
+
 When implementing this pattern it is important not to declare a context object with a lot of members in assemblies that are at the base of the system.  This is because it causes the base  to become a catch all library instead of just a base library due to all of the necessary classes that have to be tied to the state.  For instance, if you declare a ```Security``` section in the ```Context``` class then then that class, and possible  the ```User```, ```Role``` and ```Permission``` classes all have to be declared in the base library as well, or in a library lower than the base.
 
 To explain this problem further, here is a architecture sample of what not to do, with the code located in the [samples directory]().
