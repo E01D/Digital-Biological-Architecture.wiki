@@ -49,7 +49,7 @@ An series of examples is useful to understand how these various constraints.  He
 1. Stop Transaction with Commit or Rollback (any errors?)
 1. Return Result
 
-The source code located in the [sample directory]() is written to process this call sequence.   The sample does not do anything other than call a series of methods to demonstrate how data has to move around from layer to layer and from system to system.  
+The source code located in the [sample directory](https://github.com/E01D/Architecture/tree/master/samples/E01D.Samples.Architecture.ObjectContext1) is written to process this call sequence.   The sample does not do anything other than call a series of methods to demonstrate how data has to move around from layer to layer and from system to system.  
 
 The entry point for the sample is the ```Program``` method ```Main```.  All the logic for this application is accessible off of the static ```X``` class using the [API pattern]().  
 
