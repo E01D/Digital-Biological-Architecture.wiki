@@ -51,7 +51,7 @@ An series of examples is useful to understand how these various constraints.  He
 
 The source code located in the [sample directory](https://github.com/E01D/Architecture/tree/master/samples/E01D.Samples.Architecture.ObjectContext1) is written to process this call sequence.   The sample does not do anything other than call a series of methods to demonstrate how data has to move around from layer to layer and from system to system.  
 
-The entry point for the sample is the ```Program``` method ```Main```.  All the logic for this application is accessible off of the static ```X``` class using the [API pattern]().  
+The entry point for the sample is the ```Program``` method ```Main```.  All of the logic is located in the [API folder]() and  is accessible off of the static ```X``` class using the [API pattern](https://github.com/E01D/Architecture/tree/master/samples/E01D.Samples.Architecture.ObjectContext1/Api).  All of the models, classes declaring data structures, are in the [Models folder](https://github.com/E01D/Architecture/tree/master/samples/E01D.Samples.Architecture.ObjectContext1/Models).
 
 When implementing this pattern it is important not to declare a context object with a lot of members in assemblies that are at the base of the system.  This is because it causes the base  to become a catch all library instead of just a base library due to all of the necessary classes that have to be tied to the state.  For instance, if you declare a ```Security``` section in the ```Context``` class then then that class, and possible  the ```User```, ```Role``` and ```Permission``` classes all have to be declared in the base library as well, or in a library lower than the base.
 
