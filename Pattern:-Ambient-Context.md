@@ -1,12 +1,15 @@
+# Abstract
+This article discusses how and why to implement the ambient context pattern.  
+
 # Introduction
 
 ## Pattern Name
 
-Context Object
+Ambient Context
 
 ## Aliases
 
-Ambient Context, Scope 
+Object Context, Scope 
 
 ## Motivation / Forces
 
