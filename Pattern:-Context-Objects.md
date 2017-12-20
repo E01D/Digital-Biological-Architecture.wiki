@@ -53,6 +53,21 @@ The source code located in the [sample directory](https://github.com/E01D/Archit
 
 There are three layers to the application: Web, Business and Data. The Web layer represents the location where a web call would be first received by the system.  The entry method is ```DoWebOp```.  This method calls eight operations.  These include getting the ip address of the caller, generating a [log id]() for the call, getting the passed cookies and headers, authenticating the call, associating the  log id with the token, starting and stopping the transactions, and last making the call to the underlying business logic.  While all of the above operations are just mocked in this sample, none of the above operations are uncommon in production systems.   Therefore, it is not uncommon for all of the information collected to be needed by the business logic.  
 
+Here now lies the problem that is faced by developers: how should all of this temporary state information be passed around?  Is it all passed in arguments?  If so, per the first set of sample code, the following method signatures exist. 
+
+```csharp
+        public OperationOutputData Operation1(LogId logId, List<Cookie> neededCookies, AuthenticationToken authToken, OperationInputData input)
+        {
+            X.Tracing.Trace(logId);
+
+            X.Security.Authorization.Authorize(authToken);
+
+            OperationOutputData output = DoOperation1(logId, neededCookies, input);
+
+            return Operation2(logId, neededCookies, authToken, input, output);
+        }
+```
+
 When implementing this pattern it is important not to declare a context object with a lot of members in assemblies that are at the base of the system.  This is because it causes the base  to become a catch all library instead of just a base library due to all of the necessary classes that have to be tied to the state.  For instance, if you declare a ```Security``` section in the ```Context``` class then then that class, and possible  the ```User```, ```Role``` and ```Permission``` classes all have to be declared in the base library as well, or in a library lower than the base.
 
 To explain this problem further, here is a architecture sample of what not to do, with the code located in the [samples directory]().
