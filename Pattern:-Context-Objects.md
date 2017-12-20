@@ -244,3 +244,5 @@ The following is our standard class definition for a context as of the time of w
 * [Core J2EE Patterns](http://corej2eepatterns.com/ContextObject.htm)
 * [The Ambient Context Design Pattern in .NET](https://aabs.wordpress.com/2007/12/31/the-ambient-context-design-pattern-in-net/)
 * [How to write untestable code](http://misko.hevery.com/2008/07/24/how-to-write-3v1l-untestable-code/)
+* [CallContext - What are the recommendations for using this going forwards?](https://social.msdn.microsoft.com/Forums/en-US/ea21ca57-5340-439c-8ee9-f0185b5787a1/callcontext-what-are-the-recommendations-for-using-this-going-forwards?forum=async)
+* [Implicit Async Context ("AsyncLocal")](http://blog.stephencleary.com/2013/04/implicit-async-context-asynclocal.html)
