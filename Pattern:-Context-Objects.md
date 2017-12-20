@@ -53,7 +53,7 @@ The source code located in the [sample directory](https://github.com/E01D/Archit
 
 There are three layers to the application: Web, Business and Data. The Web layer represents the location where a web call would be first received by the system.  The entry method is ```DoWebOp```.  This method calls eight operations.  These include getting the ip address of the caller, generating a [log id]() for the call, getting the passed cookies and headers, authenticating the call, associating the  log id with the token, starting and stopping the transactions, and last making the call to the underlying business logic.  While all of the above operations are just mocked in this sample, none of the above operations are uncommon in production systems.   Therefore, it is not uncommon for all of the information collected to be needed by the business logic.  
 
-Here now lies the problem that is faced by developers: how should all of this temporary state information be passed around?  Is it all passed in arguments?  If so, per the first set of sample code, the following method signatures exist. 
+Here now lies the problem that is faced by developers: how should all of this temporary state information be passed around?  Is it all passed in arguments?  If so, per the first set of sample code, the following method signature for Operation1 exists with four arguments. 
 
 ```csharp
         public OperationOutputData Operation1(LogId logId, List<Cookie> neededCookies, AuthenticationToken authToken, OperationInputData input)
@@ -67,6 +67,53 @@ Here now lies the problem that is faced by developers: how should all of this te
             return Operation2(logId, neededCookies, authToken, input, output);
         }
 ```
+
+This might not seem like a lot but many more inputs could be provided in the input parameter was ungrouped.  In addition to more arguments, there would be a larger number of methods in a production system, sometimes hundreds, with many having common parameters.  This is a classic example of code smell, and the code should be changed to reduce the copy and paste redundancy.  
+
+The above code has now been refactored.  The common arguments, logid, authentication token, and the cookies, have been refactored to now exist in the context class instead of as separate parameters.  This code can be viewed by examining [sample 2]().
+
+```csharp
+    public class Context
+    {
+        public LogId LogId { get; set; }
+        public List<Cookie> NeededCookies { get; set; }
+        public AuthenticationToken AuthToken { get; set; }
+    }
+```
+
+```csharp
+        public OperationOutputData Operation1(Context context, OperationInputData input)
+        {
+            X.Tracing.Trace(context.LogId);
+
+            X.Security.Authorization.Authorize(context.AuthToken);
+
+            OperationOutputData output = DoOperation1(context, input);
+
+            return Operation2(context, input, output);
+        }
+
+        public OperationOutputData Operation2(Context context, OperationInputData input, OperationOutputData output)
+        {
+            X.Tracing.Trace(context.LogId);
+
+            X.Security.Authorization.Authorize(context.AuthToken);
+
+            DoOperation2(context, input, output);
+
+            return output;
+        }
+```
+If the code smell argument does not get a team on board about refactoring the methods, the dynamics of the software shop might.  At first glance, it might seem fine that all the business methods take in four to five arguments with many of the methods having parameters in common.  But it is usually not long until the requirements for the system change and another parameter needs to be added, potentially to all of the methods.  Now all of a sudden the developer team has to touch a lot of code, and potentially introduce a large number of bugs, or at least re-test a lot of code. If a context class was passed around instead only the context class, the methods obtaining the new data, and the actual final method in the chain using the new data would have to be modified.   This results in the development and testing team from having to do dramatically less work.   
+
+The following code shows how a new piece of information can be applied to sample 2's plumbing.  These changes can be viewed by examining the code in [sample 3]().  
+
+    If the first sample though used a context object, such changes to all of the business operations would be a lot more simple because a property could be added to the context object, and none of the methods that use the context object would have to be changed.  
+
+
+
+
+
 
 When implementing this pattern it is important not to declare a context object with a lot of members in assemblies that are at the base of the system.  This is because it causes the base  to become a catch all library instead of just a base library due to all of the necessary classes that have to be tied to the state.  For instance, if you declare a ```Security``` section in the ```Context``` class then then that class, and possible  the ```User```, ```Role``` and ```Permission``` classes all have to be declared in the base library as well, or in a library lower than the base.
 
