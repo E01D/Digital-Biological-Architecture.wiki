@@ -113,6 +113,10 @@ The following code shows how a new piece of information can be applied to sample
 
 **Making the Context Ambient**
 
+**Previous Ways Used Thread Local Storage**
+
+**New Way is to use AsyncLocal to Support Async/Await Operations**
+
 **Preventing Everything and the Kitchen Sink**
 
     If the first sample though used a context object, such changes to all of the business operations would be a lot more simple because a property could be added to the context object, and none of the methods that use the context object would have to be changed.  
