@@ -111,6 +111,10 @@ If the code smell argument does not get a team on board about refactoring the me
 
 The following code shows how a new piece of information can be applied to sample 2's plumbing.  These changes can be viewed by examining the code in [sample 3]().  
 
+**Making the Context Ambient**
+
+**Preventing Everything and the Kitchen Sink**
+
     If the first sample though used a context object, such changes to all of the business operations would be a lot more simple because a property could be added to the context object, and none of the methods that use the context object would have to be changed.  
 
 
