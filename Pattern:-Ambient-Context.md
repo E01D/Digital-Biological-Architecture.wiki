@@ -119,6 +119,8 @@ The following code shows how a new piece of information can be applied to sample
 
 **Preventing Everything and the Kitchen Sink**
 
+**Eanbling the presence of multiple ambient contexts**
+
 If the first sample though used a context object, such changes to all of the business operations would be a lot more simple because a property could be added to the context object, and none of the methods that use the context object would have to be changed.  
 
 When implementing this pattern it is important not to declare a context object with a lot of members in assemblies that are at the base of the system.  This is because it causes the base  to become a catch all library instead of just a base library due to all of the necessary classes that have to be tied to the state.  For instance, if you declare a ```Security``` section in the ```Context``` class then then that class, and possible  the ```User```, ```Role``` and ```Permission``` classes all have to be declared in the base library as well, or in a library lower than the base.
