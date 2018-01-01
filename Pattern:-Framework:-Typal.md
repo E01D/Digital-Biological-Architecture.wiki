@@ -17,15 +17,17 @@ This project structure does use the [project level guidelines](https://github.co
 
 #### E01D.Base.Typal.Models.Framework
 
-The E01D.Base.Typal.Models.Framework project is the lowest level project for this collection of projects.  It just has one reference to the E01D.Base.Identification.Models due to the type [```Typed_I```()] needing to implement the ```Id_I``` interface.  This project is exists to enable the E01D.Base.Pocos.Models project's Poco_I interface the ability to implement the ```Typed_I``` interface.  All Pocos are typed, meaning they specify the identifier of the typa they are associated to in memory. 
+The E01D.Base.Typal.Models.Framework project is the lowest level project for this collection of projects.  It just has one reference to the E01D.Base.Identification.Models due to the type [```Typed_I```]() needing to implement the ```Id_I``` interface.  This project is exists to enable the E01D.Base.Pocos.Models project's Poco_I interface the ability to implement the ```Typed_I``` interface.  All Pocos are typed, meaning they specify the identifier of the typa they are associated to in memory. 
 
-# Concepts
+### Concepts
 
-**Type**
+#### Type
 
 A type is the The Common Type System base class.  
 
-**Typa**
+#### Typed_I
+
+#### Typa 
 
 A typa is like a type but with more information.  At a minimum it has an assigned identifier that can be used to reference the type in a set of objects.  It does implement the [```Poco_I```]() interface. 
 
