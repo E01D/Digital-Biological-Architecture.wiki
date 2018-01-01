@@ -2,9 +2,12 @@
 # Typal Architectural Framework
 # Introduction
 ## Pattern
-Pattern: Framework: Typal
-## Project Scope
-This scope of projects does use the [project level guidelines](https://github.com/E01D/Architecture/wiki/Architecture-Guidlines#project-levels) that are specified in the General Architecture Guidelines.
+Typal Architectural Framework
+
+## Purpose
+The purpose of this framework is to provide a set of projects that can be used for loading, managing and editing types at runtime.
+## Project Structure
+This project structure does use the [project level guidelines](https://github.com/E01D/Architecture/wiki/Architecture-Guidlines#project-levels) that are specified in the General Architecture Guidelines.
 
 **Type**
 
