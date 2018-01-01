@@ -9,6 +9,15 @@ The purpose of this framework is to provide a set of projects that can be used f
 ## Project Structure
 This project structure does use the [project level guidelines](https://github.com/E01D/Architecture/wiki/Architecture-Guidlines#project-levels) that are specified in the General Architecture Guidelines.
 
+Projects
+* E01D.Base.Typal.Api
+* E01D.Base.Typal.Attributes
+* E01D.Base.Typal.Models
+* E01D.Base.Typal.Models.Framework
+
+**E01D.Base.Typal.Models.Framework**
+The E01D.Base.Typal.Models.Framework project is the lowest level project for this collection of projects.  It just has one reference to the E01D.Base.Identification.Models due to the type [```Typed_I```()] needing to implement the ```Id_I``` interface.  This project is exists to enable the E01D.Base.Pocos.Models project's Poco_I interface the ability to implement the ```Typed_I``` interface.  All Pocos are typed, meaning they specify the identifier of the typa they are associated to in memory. 
+
 # Concepts
 
 **Type**
@@ -19,8 +28,3 @@ A type is the The Common Type System base class.
 
 A typa is like a type but with more information.  At a minimum it has an assigned identifier that can be used to reference the type in a set of objects.  It does implement the [```Poco_I```]() interface. 
 
-Projects
-* E01D.Base.Typal.Api
-* E01D.Base.Typal.Attributes
-* E01D.Base.Typal.Models
-* E01D.Base.Typal.Models.Framework
