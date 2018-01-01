@@ -16,6 +16,7 @@ Projects
 * E01D.Base.Typal.Models.Framework
 
 **E01D.Base.Typal.Models.Framework**
+
 The E01D.Base.Typal.Models.Framework project is the lowest level project for this collection of projects.  It just has one reference to the E01D.Base.Identification.Models due to the type [```Typed_I```()] needing to implement the ```Id_I``` interface.  This project is exists to enable the E01D.Base.Pocos.Models project's Poco_I interface the ability to implement the ```Typed_I``` interface.  All Pocos are typed, meaning they specify the identifier of the typa they are associated to in memory. 
 
 # Concepts
