@@ -17,7 +17,15 @@ This project structure does use the [project level guidelines](https://github.co
 
 #### E01D.Base.Typal.Models.Framework
 
-The E01D.Base.Typal.Models.Framework project is the lowest level project for this collection of projects.  It just has one reference to the E01D.Base.Identification.Models due to the type [```Typed_I```](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Typal#typed_i) needing to implement the ```Id_I``` interface.  This project is exists to enable the E01D.Base.Pocos.Models project's Poco_I interface the ability to implement the [```Typed_I```](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Typal#typed_i) interface.  All Pocos are typed, meaning they specify the identifier of the typa they are associated to in memory. 
+The E01D.Base.Typal.Models.Framework project is the lowest level project for this collection of projects.  It just has one reference to the E01D.Base.Identification.Models due to the type [```Typed_I```](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Typal#typed_i) needing to implement the ```Id_I``` interface.  This project is exists to enable the E01D.Base.Pocos.Models project's Poco_I interface the ability to implement the [```Typed_I```](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Typal#typed_i) interface.  All Pocos are typed, meaning they specify the identifier of the typa they are associated to in memory.
+
+#### E01D.Base.Typal.Attributes
+
+#### E01D.Base.Typal.Models
+
+#### E01D.Base.Typal.Api 
+
+Provides general low level functionality that is available across all of the E01D.Base.Typal namespace and it's sub namespaces.
 
 ## Concepts
 
