@@ -10,10 +10,15 @@ The purpose of this framework is to provide a set of projects that can be used f
 This project structure does use the [project level guidelines](https://github.com/E01D/Architecture/wiki/Architecture-Guidlines#project-levels) that are specified in the General Architecture Guidelines.
 
 ### Projects
+
+The following is a list of all the projects in alphabetical order. 
+
 * E01D.Base.Typal.Api
 * E01D.Base.Typal.Attributes
 * E01D.Base.Typal.Models
 * E01D.Base.Typal.Models.Framework
+
+**_Diagram To Go Here_**
 
 #### E01D.Base.Typal.Models.Framework
 
