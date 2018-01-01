@@ -1,6 +1,6 @@
 
-# Typal Architectural Framework
-# Introduction
+
+# Introduction to the Typal Architectural Framework
 ## Pattern
 Typal Architectural Framework
 
