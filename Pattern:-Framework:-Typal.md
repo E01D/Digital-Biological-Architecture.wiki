@@ -32,16 +32,16 @@ A type is the The Common Type System base class.
 #### Typed_I
 
 ```csharp
+/// <summary>
+/// Specifies that the object has a typa id associted with it and is identifiable.
+/// </summary>
+public interface Typed_I:Id_I
+{
     /// <summary>
-    /// Specifies that the object has a typa id associted with it and is identifiable.
+    /// Gets or sets the typa id associated with the object.
     /// </summary>
-    public interface Typed_I:Id_I
-    {
-        /// <summary>
-        /// Gets or sets the typa id associated with the object.
-        /// </summary>
-        long TypaId { get; set; }
-    }
+    long TypaId { get; set; }
+}
 ```
 
 #### Typa 
