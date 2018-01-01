@@ -9,6 +9,8 @@ The purpose of this framework is to provide a set of projects that can be used f
 ## Project Structure
 This project structure does use the [project level guidelines](https://github.com/E01D/Architecture/wiki/Architecture-Guidlines#project-levels) that are specified in the General Architecture Guidelines.
 
+# Concepts
+
 **Type**
 
 **Typa**
