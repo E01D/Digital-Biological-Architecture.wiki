@@ -21,7 +21,11 @@ The E01D.Base.Typal.Models.Framework project is the lowest level project for thi
 
 #### E01D.Base.Typal.Attributes
 
+Provides general attributes that is available across all of the E01D.Base.Typal namespace and it's sub namespaces.
+
 #### E01D.Base.Typal.Models
+
+Provides general low level models that is available across all of the E01D.Base.Typal namespace and it's sub namespaces.
 
 #### E01D.Base.Typal.Api 
 
