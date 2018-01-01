@@ -1,4 +1,8 @@
 Pattern: Framework: Typal
+# Typal Architectural Framework
+## Introduction
+### Project Scope
+This scope of projects does use the [project level guidelines](https://github.com/E01D/Architecture/wiki/Architecture-Guidlines#project-levels) that are specified in the General Architecture Guidelines.
 
 **Type**
 
