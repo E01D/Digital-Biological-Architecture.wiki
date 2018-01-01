@@ -13,10 +13,11 @@ This project structure does use the [project level guidelines](https://github.co
 
 **Type**
 
+A type is the The Common Type System base class.  
+
 **Typa**
 
-A typa is like a type but with more information.  It does implement the [```Poco_I```]() interface.
-
+A typa is like a type but with more information.  At a minimum it has an assigned identifier that can be used to reference the type in a set of objects.  It does implement the [```Poco_I```]() interface. 
 
 Projects
 * E01D.Base.Typal.Api
