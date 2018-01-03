@@ -5,7 +5,7 @@
 Typal Architectural Framework
 
 ## Purpose
-The purpose of this framework is to provide a set of projects that can be used for manipulating and analyzing runtime types, i.e i is reflection oriented.  This is contrast to the [Metadata Architectural Framework](https://github.com/E01D/Architecture/wiki/Pattern:-Architectural:-Metadata) which is used for type modeling and manipulating types in assemblies.  
+The purpose of this framework is to provide a set of projects that can be used for manipulating and analyzing runtime types, i.e it is reflection oriented.  This is contrast to the [Metadata Architectural Framework](https://github.com/E01D/Architecture/wiki/Pattern:-Architectural:-Metadata) which is used for type modeling and manipulating types in assemblies.  
 
 ## Project Structure
 This project structure does use the [project level guidelines](https://github.com/E01D/Architecture/wiki/Architecture-Guidlines#project-levels) that are specified in the General Architecture Guidelines.
