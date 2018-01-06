@@ -55,6 +55,11 @@ This article outlines the various patterns that are discussed in this architectu
 * Data API Pattern
 
 ## Level 3 - System Patterns
+
+Level three patterns build upon the first and second level of patterns.  These patterns are generally composed of much larger libraries and provide broad functionality.  
+
+The Cli and Clr patterns complement each other, with the fomer being design oriented and the latter being more runtime oriented.
+
 * Cli
   * Metadata
     * Conceptual
