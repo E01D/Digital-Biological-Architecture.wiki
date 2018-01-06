@@ -60,7 +60,7 @@ This article outlines the various patterns that are discussed in this architectu
     * Conceptual
     * Physical
     * Structural
-    * [Semantics]()
+    * [Semantics](https://github.com/E01D/Architecture/wiki/Cli-Semantic-Metadata)
 * Clr
   * Reflection
     * Typal
