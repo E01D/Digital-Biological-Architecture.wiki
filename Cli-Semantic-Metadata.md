@@ -1,5 +1,7 @@
 # Introduction
 
+This high level pattern is useful to use when needing to perform semantic modeling of CLI types.  
+
 # Design Notes
 
 ## Use of Identifiers over Type Handles
