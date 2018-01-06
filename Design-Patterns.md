@@ -32,7 +32,7 @@ This article outlines the various patterns that are discussed in this architectu
     * [Context Object](https://github.com/E01D/Architecture/wiki/Pattern:-Context-Objects)
     * Id 
     * Poco
-## Level 2 - Framework Patterns
+## Level 2 - Base Patterns
   * Base
     * [Container](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Container)
     * [Contextual](https://github.com/E01D/Architecture/wiki/Pattern:-Framework:-Contextual)
@@ -54,8 +54,16 @@ This article outlines the various patterns that are discussed in this architectu
 * Logic API Pattern
 * Data API Pattern
 
-
-
+## Level 3 - System Patterns
+* Cli
+  * Metadata
+    * Conceptual
+    * Physical
+    * Structural
+    * Semantics
+* Clr
+  * Reflection
+    * Typal
 # References
 
 * [Iluwatar's Java Design Patterns](https://github.com/iluwatar/java-design-patterns)
