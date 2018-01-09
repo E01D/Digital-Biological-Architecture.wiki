@@ -1,0 +1,1 @@
+The idea of the layers pattern is to not have to worry about what processes a logical or data request, but that it gets processed.  
