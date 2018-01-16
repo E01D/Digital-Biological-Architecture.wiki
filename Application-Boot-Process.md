@@ -23,3 +23,7 @@ At this point in time, all information should be stored based upon type and not 
 Before any of the identifier settings
 
 This stage does need to have the contextual stage complete as it needs to populate a confrontational context.  
+
+## Identification Setup
+
+
