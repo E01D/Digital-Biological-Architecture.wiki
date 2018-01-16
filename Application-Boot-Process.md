@@ -18,7 +18,7 @@ The first goal of the application to create a place in memory to start storing a
 
 At this point in time, all information should be stored based upon type and not based upon any additional identification system.  Identification is pointless at this stage in the game as the assemblies have no way of finding types based upon identifiers this early in application boot process.
 
-## Confrontational Setup
+## Configurational Setup
 
 Before any of the identifier settings
 
