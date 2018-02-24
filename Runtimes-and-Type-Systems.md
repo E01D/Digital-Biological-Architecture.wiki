@@ -6,3 +6,6 @@ A runtime system is a collection of functionality that provides software executi
 * Id Generation and Management
 * Type System
 * Object Creation
+* Code Execution
+* Garbage Collection
+* Code Verification
