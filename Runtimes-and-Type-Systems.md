@@ -1,11 +1,25 @@
 # Runtime Systems
-A runtime system is a collection of functionality that provides software execution services.  The services can include type systems, type checking, code verification, garbage collection, code execution and more.  Runtimes systems are developed here to enable software systems that examine their own code, execute their own code, and provide a research tool for other projects that are wanting to implement a runtime. The current architecture supports the development of two runtimes: Dotnet and Digicella.  In theory, the plan down the road is to enable these runtimes to be compiled to native code to enable C# code to execute on C# code by way of the COSMOS compilers.
+A runtime system is a collection of functionality that provides software execution services.  The services can include configuration management, type systems, type checking, code verification, garbage collection, code execution and more.  Runtimes systems are developed here to enable software systems that examine their own code, execute their own code, and provide a research tool for other projects that are wanting to implement a runtime. The current architecture supports the development of two runtimes: Dotnet and Digicella.  In theory, the plan down the road is to enable these runtimes to be compiled to native code to enable C# code to execute on C# code by way of the COSMOS compilers.
 
 # Subsystems
 
+* Configuration and Setting Management
 * Id Generation and Management
 * Type System
 * Object Creation
 * Code Execution
 * Garbage Collection
 * Code Verification
+
+# History
+
+## Traditional
+
+At first runtimes were systems that were used by operating systems to execute machine indepdent code.  
+
+## Modern Outlook
+
+Now that programs have become more complex and need dynamic type information to run successfully the concept of a runtime is morphying too.  Borrowing from a cell, a more modern definition of a runtime is a collection of software execution services that provides base functionality for a software program to execute.  
+
+The services that were not part of the runtime, like identifier management, type management, inversion of control are becoming part of the runtime to allow library services to take a runtime instance in as an argument.  This allows for systems like CSV parsing to not be directly tied to global variables, but can consume the global runtime instances if no other instance is used.  CSV file parsing uses a runtime to provide it with type information so it can map columns in a file with records.  Other systems like json object mapping, object databases, SQL generators, object to relationship mappers also use dynamic type information and need the capabilities of runtime to provide basic functionality support.
+
