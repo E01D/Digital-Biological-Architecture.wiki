@@ -23,3 +23,10 @@ Now that programs have become more complex and need dynamic type information to 
 
 The services that were not part of the runtime, like identifier management, type management, inversion of control are becoming part of the runtime to allow library services to take a runtime instance in as an argument.  This allows for systems like CSV parsing to not be directly tied to global variables, but can consume the global runtime instances if no other instance is used.  CSV file parsing uses a runtime to provide it with type information so it can map columns in a file with records.  Other systems like json object mapping, object databases, SQL generators, object to relationship mappers also use dynamic type information and need the capabilities of runtime to provide basic functionality support.
 
+# Booting
+
+This section discusses the runtime boot process.  
+
+
+
+
