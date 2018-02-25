@@ -5,4 +5,4 @@ Here Evobolics examines various design patterns and how to put them all together
 Please forgive the sparsity of the information as this wiki is built out.
 
 * [Design Patterns](https://github.com/E01D/Architecture/wiki/Design-Patterns)
-* [Runtimes and Type Systems](https://github.com/E01D/Architecture/wiki/Runtimes-and-Type-Systems)
+* [Developing a Digital Biology](https://github.com/E01D/Architecture/wiki/Developing-a-Digital-Biology)
