@@ -32,6 +32,10 @@ A runtime does not come into existence.  There are a series of systems that crea
 * Contextual 
 * Id Generation
 
+## Logging (Fundamental Version)
+
+One of the very early systems, if not the earliest to exist is the logging system.  This system provides the ability for all other systems activities to be tracked. 
+
 ## Object Creation
 
 The purpose of the object creation system is to establish a central pipeline for all object creation as early as possible in the program's execution.  This way any request for an instance can be directed by logic and not just fulfilled by the underlying runtime through a constructor invocation.  This system just needs an instance of an object factory to work, not even the contextual system.
