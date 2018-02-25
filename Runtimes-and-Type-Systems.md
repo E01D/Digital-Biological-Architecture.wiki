@@ -34,7 +34,8 @@ A runtime does not come into existence.  There are a series of systems that crea
 
 It was conceived that these systems are really components of a runtime and should not exist separately on there own.  But this thought was dismissed over time, as it is possible to use these services without the need of a runtime.  As long as the object instances consuming these objects can rely upon the presence of a single global state, these early systems are sufficient.  Unfortunately though, global state comes with the limitation there can only be one instance of that state.  This can constrain a developer, as it prevents the creation of duplicate copies of early system state for reusable components.  For instance, if a comma separated value (CSV) reader need to configure its types, if exclusively using global state, then each reader would use the same underlying type system and identifier systems.  Given you might want to configure the types and object creation differently for one reader than another, having them dependent upon the same global type system is constraining.  
 
-To 
+To beyond global state developmental enveloping process was conceived.  Inspired by nature's creation of a cell from a collective group of chemotons (i.e. global pathways),  
+
 But global state is generally frowned upon as it lOne of the kickers that really brings a runtime into existence is the need for groupings of these early systems to exist and for the  type management.  Until this level of service is needed, the individual early systems can work in concert in place of a runtime.  
 
 ## Logging (Fundamental Version)
