@@ -1,7 +1,10 @@
-# Runtime Systems
+# Introduction
+The computer systems on movie Jurassic Park were visually inspiring in their complexity.  The ability to see all the modules of a system and turn them on and off from a central control program.  This complexity pales though to the complexity that exists within a single living cell.  
+
+## Runtime Systems
 A runtime system is a collection of functionality that provides software execution services.  The services can include configuration management, type systems, type checking, code verification, garbage collection, code execution and more.  Runtimes systems are developed here to enable software systems that examine their own code, execute their own code, and provide a research tool for other projects that are wanting to implement a runtime. The current architecture supports the development of two runtimes: Dotnet and Digicella.  In theory, the plan down the road is to enable these runtimes to be compiled to native code to enable C# code to execute on C# code by way of the COSMOS compilers.
 
-# Subsystems
+## Subsystems
 
 * Configuration and Setting Management
 * Id Generation and Management
@@ -11,13 +14,13 @@ A runtime system is a collection of functionality that provides software executi
 * Garbage Collection
 * Code Verification
 
-# History
+## History
 
-## Traditional
+### Traditional
 
 At first runtimes were systems that were used by operating systems to execute machine indepdent code.  
 
-## Modern Outlook
+### Modern Outlook
 
 Now that programs have become more complex and need dynamic type information to run successfully the concept of a runtime is morphying too.  Borrowing from a cell, a more modern definition of a runtime is a collection of software execution services that provides base functionality for a software program to execute.  
 
