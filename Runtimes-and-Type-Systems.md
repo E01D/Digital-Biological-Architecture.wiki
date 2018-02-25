@@ -23,6 +23,14 @@ Now that programs have become more complex and need dynamic type information to 
 
 The services that were not part of the runtime, like identifier management, type management, inversion of control are becoming part of the runtime to allow library services to take a runtime instance in as an argument.  This allows for systems like CSV parsing to not be directly tied to global variables, but can consume the global runtime instances if no other instance is used.  CSV file parsing uses a runtime to provide it with type information so it can map columns in a file with records.  Other systems like json object mapping, object databases, SQL generators, object to relationship mappers also use dynamic type information and need the capabilities of runtime to provide basic functionality support.
 
+# Early Systems
+
+A runtime does not come into existence.  There are a series of systems that created along the way to faciliate the formation of a runtime.  
+
+* Contextual 
+* Object Creation
+* Id Generation
+
 # Booting
 
 The boot process is a developmental process where individual systems get incorporated into a runtime.  There are stand alone systems like object creation and id generation that exists prior to a runtime being in existence.  But when a runtime does come into existence, these simple systems need to become part of default runtime.  For most systems, other than low end object generation, they need a state to work.  This state is provided by a contextual system.  The contextual system can be thought of as an environment where instances of objects exist.  Each instance can be requested based upon type.  When a runtime is developing, it absorbs these objects that exist in the context and uses them for its own.  If necessary it can switch them out for different copies.  TBC.
