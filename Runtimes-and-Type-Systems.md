@@ -23,7 +23,9 @@ Now that programs have become more complex and need dynamic type information to 
 
 The services that were not part of the runtime, like identifier management, type management, inversion of control are becoming part of the runtime to allow library services to take a runtime instance in as an argument.  This allows for systems like CSV parsing to not be directly tied to global variables, but can consume the global runtime instances if no other instance is used.  CSV file parsing uses a runtime to provide it with type information so it can map columns in a file with records.  Other systems like json object mapping, object databases, SQL generators, object to relationship mappers also use dynamic type information and need the capabilities of runtime to provide basic functionality support.
 
-# Early Systems
+# Environmental Based Execution
+
+## Early Systems
 
 A runtime does not come into existence.  There are a series of systems that created along the way to faciliate the formation of a runtime.  
 
@@ -38,19 +40,23 @@ Unfortunately though, global state comes with the limitation there can only be o
 
 To move beyond global state while still providing the flexibility that these early systems can provide a developer,  developmental enveloping process was conceived.  Inspired by nature's creation of a cell from a collective group of [chemotons](https://en.wikipedia.org/wiki/Chemoton) (i.e. global pathways),  the states of the early system instances can be grouped under a single default runtime.  This initial runtime becomes effectively the first proto-cell. 
 
-## Logging (Fundamental Version)
+### Logging (Fundamental Version)
 
 One of the very early systems, if not the earliest to exist is the logging system.  This system provides the ability for all other systems activities to be tracked. 
 
-## Object Creation
+### Object Creation
 
 The purpose of the object creation system is to establish a central pipeline for all object creation as early as possible in the program's execution.  This way any request for an instance can be directed by logic and not just fulfilled by the underlying runtime through a constructor invocation.  This system just needs an instance of an object factory to work, not even the contextual system.
 
-## Contextual System
+### Contextual System
 
-## Id Generation
+### Id Generation
 
-# Booting (Runtime Development)
+## Environmental Booting
+
+# Runtime Based Execution
+
+## Booting (Runtime Development)
 
 The boot process is a developmental process where individual systems get incorporated into a runtime.  There are stand alone systems like object creation and id generation that exists prior to a runtime being in existence.  But when a runtime does come into existence, these simple systems need to become part of default runtime.  For most systems, other than low end object generation, they need a state to work.  This state is provided by a contextual system.  The contextual system can be thought of as an environment where instances of objects exist.  Each instance can be requested based upon type.  When a runtime is developing, it absorbs these objects that exist in the context and uses them for its own.  If necessary it can switch them out for different copies.  TBC.
 
