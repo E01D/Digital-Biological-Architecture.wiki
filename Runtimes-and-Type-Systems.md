@@ -25,7 +25,6 @@ The services that were not part of the runtime, like identifier management, type
 
 # Booting
 
-This section discusses the runtime boot process.  
 The boot process is a developmental process where individual systems get incorporated into a runtime.  There are stand alone systems like object creation and id generation that exists prior to a runtime being in existence.  But when a runtime does come into existence, these simple systems need to become part of default runtime.  For most systems, other than low end object generation, they need a state to work.  This state is provided by a contextual system.  The contextual system can be thought of as an environment where instances of objects exist.  Each instance can be requested based upon type.  When a runtime is developing, it absorbs these objects that exist in the context and uses them for its own.  If necessary it can switch them out for different copies.  TBC.
 
 
