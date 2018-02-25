@@ -27,7 +27,7 @@ The services that were not part of the runtime, like identifier management, type
 
 A runtime does not come into existence.  There are a series of systems that created along the way to faciliate the formation of a runtime.  
 
-
+* Logging (Fundamental)
 * Object Creation
 * Contextual 
 * Id Generation
