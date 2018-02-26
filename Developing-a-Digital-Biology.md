@@ -30,6 +30,14 @@ The services that were not part of the runtime, like identifier management, type
 
 It is important to understand how to structure the methods and execution graph before diving into how to build the functionality that needs to be developed to create a digital biology.  This system makes a strong effort to keep methods and the models they act upon separate from each other.  This is to enable the ability for the methods and the state to be separate swapped out a runtime with constraining the other.  For instance a developer should be able to upgrade a model and add a new property without having to touch the wired up execution model.  Conversely, a method should be able to exchanged without having to touch all the models that particular method.  
 
+The first way this separation of method and state can be accomplished is through the use of static classes that have unique names that hold onto an api instance.
+
+For instance, if a developer wanted to log an error the developer could just code
+```csharp
+XLog.LogException(exception);
+```
+
+
 At the same time we want to be able to have the ability to call It is important to understand how api calls are declared and managed.  
 
 Framework Level of Calls
