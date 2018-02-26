@@ -37,6 +37,8 @@ A runtime does not come into existence.  There are a series of systems that crea
 * Contextual 
 * Id Generation
 
+The solutional placement in of these early systems into the ```E01D.Base.Cl.Infrastructure``` was considered but ultimately rejected.  These systems can exist outside of the common language infrastructure even if they can be used and be part of the common language infrastructure specification. 
+
 
 
 ### Logging (Fundamental Version)
