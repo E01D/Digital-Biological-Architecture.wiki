@@ -26,9 +26,31 @@ Now that programs have become more complex and need dynamic type information to 
 
 The services that were not part of the runtime, like identifier management, type management, inversion of control are becoming part of the runtime to allow library services to take a runtime instance in as an argument.  This allows for systems like CSV parsing to not be directly tied to global variables, but can consume the global runtime instances if no other instance is used.  CSV file parsing uses a runtime to provide it with type information so it can map columns in a file with records.  Other systems like json object mapping, object databases, SQL generators, object to relationship mappers also use dynamic type information and need the capabilities of runtime to provide basic functionality support.
 
-# Api Calls
+# Api Calls and Execution Model for a Digital Biology
 
-This system makes a strong effort to keep methods and the models they act upon seperate.  At the same time we want to be able to have the ability to call 
+This system makes a strong effort to keep methods and the models they act upon separate from each other.  This is to enable the ability for the methods and the state to be separate swapped out a runtime with constraining the other.  For instance a developer should be able to upgrade a model and add a new property without having to touch the wired up execution model.  Conversely, a method should be able to exchanged without having to touch all the models that particular method.  At the same time we want to be able to have the ability to call It is important to understand how api calls are declared and managed.  
+
+Framework Level of Calls
+* Logging
+* Tracing
+* Debugging
+* Framework State - is a debugger attached, 
+* Console access - there is just one default console
+
+XKernel.GetPlasmFor(someObject)
+
+Conceptually, a developer needs to be able to call the following commands in component level code:
+XLog.LogError()
+XLog.LogWarning();
+XLog.Log
+
+Given there is just one logging api active, then its possible to call a 
+
+
+Difference now is that I can call 
+framework.LogError();
+
+
 * framework.Api.Objectal.Create()
 * framework.Api.Logging.
 * framework.Api.Collections
