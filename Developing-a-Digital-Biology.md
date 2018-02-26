@@ -79,7 +79,11 @@ This could be generally acceptable for low level framework level code like colle
 The drawback to this method is that just one version of an api can exist at at time.  But for dynamic systems where different copies of the same method need to be able to co-exist simultaneously, and possibly compete, this constraint is unacceptable.
 
 
-The alternative to this method is to 
+The alternative to this method is to have the models be tied functionality grouping. Before the entry point was a static class.  In the example above this was ```XLog```.  XLog can be substitued for a variable housing a model state that needs to be acted upon.
+
+```XLog.``` transtions to ```model.```
+
+
 
 
 At the same time we want to be able to have the ability to call It is important to understand how api calls are declared and managed.  
