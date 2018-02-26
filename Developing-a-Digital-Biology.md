@@ -63,6 +63,17 @@ public static class XLog
 }
 ```
 
+In practice this method of coding has worked well and the only annoying part is that it takes a few extra characters to specify a method name as you have to say XLog.Api.LogException(logger, exception) to log an exception with a logger instead of logger.LogException(exception).  The later can be accomplised though with an extension method that ties back to the domain. 
+
+ ```csharp
+public static class LoggerExts
+{
+   public static LogEntry_I LogException(this Logger_I logger, System.Exception exception)
+   { 
+      return XLog.Api.LogException(logger, exception);
+   }
+}
+```
 
 
 
