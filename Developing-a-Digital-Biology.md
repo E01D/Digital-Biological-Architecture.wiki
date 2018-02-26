@@ -39,7 +39,7 @@ This system makes a strong effort to keep methods and the models they act upon s
 * environment.Api.
 * runtime.Api.
 
-```{plasmObject}.{Api property or method}.{globalObjectMethodCarrier}.{PlasmObjectMethod(plasmObject)}```
+```{plasmObject}.{Api()}.{globalObjectMethodCarrier}.{PlasmObjectMethod(plasmObject)}```
 
 # Fundamental Base Libraries
 
