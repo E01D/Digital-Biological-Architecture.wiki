@@ -26,6 +26,21 @@ Now that programs have become more complex and need dynamic type information to 
 
 The services that were not part of the runtime, like identifier management, type management, inversion of control are becoming part of the runtime to allow library services to take a runtime instance in as an argument.  This allows for systems like CSV parsing to not be directly tied to global variables, but can consume the global runtime instances if no other instance is used.  CSV file parsing uses a runtime to provide it with type information so it can map columns in a file with records.  Other systems like json object mapping, object databases, SQL generators, object to relationship mappers also use dynamic type information and need the capabilities of runtime to provide basic functionality support.
 
+# Api Calls
+
+This system makes a strong effort to keep methods and the models they act upon seperate.  At the same time we want to be able to have the ability to call 
+* framework.Api.Objectal.Create()
+* framework.Api.Logging.
+* framework.Api.Collections
+* framework.Api.Net
+* framework.Api.IO
+* environment.Api.Identification.
+* environment.Api.Typal.
+* environment.Api.
+* runtime.Api.
+
+```{plasmObject}.{Api property or method}.{globalObjectMethodCarrier}.{PlasmObjectMethod(plasmObject)}```
+
 # Fundamental Base Libraries
 
 These are the libraries that are needed to build the fundamental algorithms.  Many of these libraries are redesigns of [Microsoft .NET Core libraries.](https://github.com/dotnet/corefx)
