@@ -74,7 +74,12 @@ public static class LoggerExts
    }
 }
 ```
+This could be generally acceptable for low level framework level code like collections and logging or for applications whose functionality is generally static.  Think about it for a moment, does the framework code that a developer use really ever change during execution?  Or for a business application, does the logic for a business formula change?  Not really.  Thus this method can generally work out well.  
 
+The drawback to this method is that just one version of an api can exist at at time.  But for dynamic systems where different copies of the same method need to be able to co-exist simultaneously, and possibly compete, this constraint is unacceptable.
+
+
+The alternative to this method is to 
 
 
 At the same time we want to be able to have the ability to call It is important to understand how api calls are declared and managed.  
