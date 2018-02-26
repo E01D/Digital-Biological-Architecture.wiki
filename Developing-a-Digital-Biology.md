@@ -48,6 +48,24 @@ public static class XLog
 }
 ```
 
+Now if the static method contained the code, there would be no way to swap out the functionality at runtime.  One solution found to this problem is to then have the static method host a static property named ```Api``` where the actual implementation can be housed.  The result is that the static class just acts as a conduit for any method calls it hosts and as a state holder for the Api.  Because this pattern is so useful, this architecture calls these statics claseses a domain, not to be confused with an internet domain.  
+
+
+```csharp
+public static class XLog
+{
+   public static LogApi_I Api {get; set;} = new LogApi();
+
+   public static LogEntry_I LogException(System.Exception exception)
+   { 
+      return Api.LogException(exception);
+   }
+}
+```
+
+
+
+
 At the same time we want to be able to have the ability to call It is important to understand how api calls are declared and managed.  
 
 Framework Level of Calls
