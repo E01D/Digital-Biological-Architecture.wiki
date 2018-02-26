@@ -28,6 +28,12 @@ The services that were not part of the runtime, like identifier management, type
 
 # Environmental Based Execution
 
+## Fundamental Base Libraries
+
+### Booting
+
+The booting libraries contains functionality related to both environmental booting and runtime booting.  Because of this duality, it was decided that this functionality should be separated from both the environmental libraries and the runtime libraries.
+
 ## Early Systems
 
 A runtime does not come into existence.  There are a series of systems that created along the way to faciliate the formation of a runtime.  
