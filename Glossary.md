@@ -18,7 +18,7 @@ public class CollectionFluent:Fluent<object>, CollectionFluent_I
 
 **Fluent Hub** - A static class that contains extension methods that extend plasms and provide fluents via fluent taps.
 
-**[Fluent Tap](https://github.com/E01D/Digital-Biological-Architecture/wiki/Fluent-Tap)** - 
+**[Fluent Tap](https://github.com/E01D/Digital-Biological-Architecture/wiki/Fluent-Tap)** - A static class that is used to provide instances of a fluent quickly without the aide of a dictionary.
 
 **Model** - An object that contains state and only state.  
 ```csharp
