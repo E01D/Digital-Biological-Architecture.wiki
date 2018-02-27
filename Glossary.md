@@ -1,6 +1,6 @@
 Below are the definitions that are used by this architecture.  Where appropriate, examples of the concepts are provided in code to demonstrate the concept.
 
-**API** - A stateless object, that is an application programmer interface (API) that contains a series of methods and properties containing referring to child APIs.
+[**API**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Api) - A stateless object, that is an application programmer interface (API) that contains a series of methods and properties containing referring to child APIs.
 
 [**Domain**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Domain) - A domain is a static class that acts as a singleton and provides quick access to a single instance of an API and its associated child APIs. A domains is more formally called an 'API Domain' when needing to distinguish it from web domains. 
 
@@ -22,7 +22,7 @@ public class CollectionFluent:Fluent<object>, CollectionFluent_I
 
 [**Fluent Tap**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Fluent-Tap) - A static class that is used to provide instances of a fluent quickly without the aide of a dictionary.
 
-[**Model**]((https://github.com/E01D/Digital-Biological-Architecture/wiki/Fluent-Tap)) - An object that contains state and no methods or other functional members.
+[**Model**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Model) - An object that contains state and no methods or other functional members.
 ```csharp
 public class LogEntry:LogEntry_I
 {
