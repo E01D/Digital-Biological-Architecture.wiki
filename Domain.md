@@ -1,1 +1,1 @@
-A static class that acts as a singleton and provides quick access to a single instance of an API and its associated child APIs.  
+A domain (more formally an API domain) is a static class that acts as a singleton and provides quick access to a single instance of an API and its associated child APIs.  
