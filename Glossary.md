@@ -41,4 +41,11 @@ public class LogEntry:LogEntry_I
 
 [**Obj**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Obj) - An Obj is a model or api associated with a plasm.
 
+```csharp
+public interface Obj_I
+{
+    Plasm_I Plasm { get; }
+}
+```
+
 [**Plasm**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Plasm) - An object that has a collection of apis and global state scoped to it.
