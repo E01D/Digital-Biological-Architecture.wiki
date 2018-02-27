@@ -20,6 +20,17 @@ public class CollectionFluent:Fluent<object>, CollectionFluent_I
 
 **Model** - An object that contains state.
 
+public class LogEntry:LogEntry_I
+{
+    public string CallerMemberName { get; set; }
+
+    public string CallerFilePath { get; set; }
+
+    public int CallerLineNumber { get; set; }
+
+    ...
+}
+
 **Extension** - An static class containing methods that enable a model to reference functionality pertaining to the model without having to access the functionality through an api tree.
 
 **Plasm** - An object that has a collection of apis and global state scoped to it.
