@@ -1,0 +1,1 @@
+A fluent, more formally a fluent API, is a transitive class that is an API that is tied to a particular instance of model.
