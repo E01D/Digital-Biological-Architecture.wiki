@@ -2,7 +2,9 @@
 
 **Fluent** - A fluent is an api that has been tied to a single state property that can be used to fill in method arguments. 
 
-**Fluent Hub** - 
+**Fluent Hub** - A static class that contains extension methods that extend plasms and provide fluents via fluent taps.
+
+**Fluent Tap** - 
 
 **Model** - An object that contains state.
 
