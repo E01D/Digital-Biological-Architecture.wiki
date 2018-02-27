@@ -2,7 +2,7 @@ Below are the definitions that are used by this architecture.  Where appropriate
 
 **API** - A stateless object, that is an application programmer interface (API) that contains a series of methods and properties containing referring to child APIs.
 
-**Domain** - A domains is also called an 'API Domain'. - 
+**Domain** - A domain is a static class that acts as a singleton and provides quick access to a single instance of an API and its associated child APIs. A domains is more formally called an 'API Domain' when needing to distinguish it from web domains. 
 
 **Fluent** - A fluent is an api that has been tied to a single state property that can be used to fill in method arguments. 
 
