@@ -48,4 +48,4 @@ public interface Obj_I
 }
 ```
 
-[**Plasm**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Plasm) - A plasm is an object is a model containing scoped state and is associated with a collection of apis.
+[**Plasm**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Plasm) - A plasm is an object that is a model containing scoped state and is associated with a collection of apis.
