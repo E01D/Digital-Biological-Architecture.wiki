@@ -1,0 +1,1 @@
+Used to provide instances of a fluent without having to use a dictionary.  
