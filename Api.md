@@ -1,0 +1,1 @@
+A stateless object, that is an application programmer interface (API) that contains a series of methods and properties containing referring to child APIs.
