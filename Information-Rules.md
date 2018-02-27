@@ -1,0 +1,1 @@
+A static classes can contain code, but all work should be delegated to an api.
