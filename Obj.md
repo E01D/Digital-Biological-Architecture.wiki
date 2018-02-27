@@ -1,0 +1,1 @@
+An object that is associated with a plasm.
