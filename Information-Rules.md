@@ -1,1 +1,1 @@
-A static classes can contain code, but all work should be delegated to an api.
+A static classes can contain code, but all work should be delegated to an api to enable the functionality to be changed at runtime.
