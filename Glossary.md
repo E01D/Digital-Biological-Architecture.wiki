@@ -34,6 +34,7 @@ public class LogEntry:LogEntry_I
 }
 ```
 *Figure* - Above is an example of a class that is model.  Notice the class only declares properties (and possibly fields)
+
 **Extension** - An static class containing methods that enable a model to reference functionality pertaining to the model without having to access the functionality through an api tree.
 
 **Plasm** - An object that has a collection of apis and global state scoped to it.
