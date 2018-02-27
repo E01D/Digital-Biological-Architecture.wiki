@@ -1,3 +1,5 @@
+Below are the definitions that are used by this architecture.  Where appropriate, examples of the concepts are provided in code to demonstrate the concept.
+
 **API** - A stateless object, that is an application programmer interface (API) that contains a series of methods and properties containing referring to child APIs.
 
 **Fluent** - A fluent is an api that has been tied to a single state property that can be used to fill in method arguments. 
