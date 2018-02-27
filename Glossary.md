@@ -41,4 +41,4 @@ public class LogEntry:LogEntry_I
 
 [**Obj**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Obj) - An object that is associated with a plasm.
 
-**Plasm** - An object that has a collection of apis and global state scoped to it.
+[**Plasm**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Plasm) - An object that has a collection of apis and global state scoped to it.
