@@ -20,9 +20,9 @@ public class CollectionFluent:Fluent<object>, CollectionFluent_I
 
 **Fluent Hub** - A static class that contains extension methods that extend plasms and provide fluents via fluent taps.
 
-**[Fluent Tap](https://github.com/E01D/Digital-Biological-Architecture/wiki/Fluent-Tap)** - A static class that is used to provide instances of a fluent quickly without the aide of a dictionary.
+[**Fluent Tap**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Fluent-Tap) - A static class that is used to provide instances of a fluent quickly without the aide of a dictionary.
 
-**Model** - An object that contains state and no methods or other functional members.
+[**Model**]((https://github.com/E01D/Digital-Biological-Architecture/wiki/Fluent-Tap)) - An object that contains state and no methods or other functional members.
 ```csharp
 public class LogEntry:LogEntry_I
 {
