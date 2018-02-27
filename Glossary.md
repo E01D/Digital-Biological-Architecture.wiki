@@ -39,4 +39,6 @@ public class LogEntry:LogEntry_I
 
 **Extension** - An static class containing methods that enable a model to reference functionality pertaining to the model without having to access the functionality through an api tree.
 
+[**Obj**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Obj) - An object that is associated with a plasm.
+
 **Plasm** - An object that has a collection of apis and global state scoped to it.
