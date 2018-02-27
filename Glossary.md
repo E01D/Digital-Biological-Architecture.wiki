@@ -2,6 +2,18 @@
 
 **Fluent** - A fluent is an api that has been tied to a single state property that can be used to fill in method arguments. 
 
+```csharp
+public class Fluent<T>:Fluent_I<T>
+{
+    public T Reference { get; set; }
+}
+
+public class CollectionFluent:Fluent<object>, CollectionFluent_I
+{
+
+}
+```
+
 **Fluent Hub** - A static class that contains extension methods that extend plasms and provide fluents via fluent taps.
 
 **Fluent Tap** - 
