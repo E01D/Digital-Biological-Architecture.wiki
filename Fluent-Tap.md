@@ -1,1 +1,1 @@
-Used to provide instances of a fluent without having to use a dictionary.  
+A static class that is used to provide instances of a fluent quickly without the aide of a dictionary.
