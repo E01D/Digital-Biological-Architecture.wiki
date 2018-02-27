@@ -1,1 +1,1 @@
-A static class that is used to provide instances of a fluent quickly without the aide of a dictionary.
+A static class that is used to provide instances of a fluent quickly without the aide of a dictionary.  The combination of a fluent hub and tap improves upon the concept of a domain by enabling more than one api to be tied to static instance.
