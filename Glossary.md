@@ -2,6 +2,8 @@ Below are the definitions that are used by this architecture.  Where appropriate
 
 **API** - A stateless object, that is an application programmer interface (API) that contains a series of methods and properties containing referring to child APIs.
 
+**Domain (API Domain) ** - 
+
 **Fluent** - A fluent is an api that has been tied to a single state property that can be used to fill in method arguments. 
 
 ```csharp
