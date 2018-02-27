@@ -1,4 +1,4 @@
-**Api** - An object that contains a series of methods and child apis that are stateless.
+**Api** - A stateless object, that is an application programmer interface (API) that contains a series of methods and properties containing child apis.
 
 **Fluent** - A fluent is an api that has been tied to a single state property that can be used to fill in method arguments. 
 
