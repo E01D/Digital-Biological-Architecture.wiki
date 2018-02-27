@@ -1,0 +1,1 @@
+A model is an object that contains state and no methods or other functional members.
