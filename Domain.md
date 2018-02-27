@@ -1,0 +1,1 @@
+A static class that acts as a singleton and provides quick access to a single instance of an API and its associated child APIs.  
