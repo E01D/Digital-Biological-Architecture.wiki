@@ -4,7 +4,7 @@ Below are the definitions that are used by this architecture.  Where appropriate
 
 [**Domain**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Domain) - A domain is a static class that acts as a singleton and provides quick access to a single instance of an API and its associated child APIs. A domains is more formally called an 'API Domain' when needing to distinguish it from web domains. 
 
-**Fluent** - A fluent is an api that has been tied to a single state property that can be used to fill in method arguments. 
+[**Fluent**](https://github.com/E01D/Digital-Biological-Architecture/wiki/Fluent) - A fluent, more formally a fluent API, is a transitive class that is an API that is tied to a particular instance of model.
 
 ```csharp
 public class Fluent<T>:Fluent_I<T>
