@@ -1,0 +1,1 @@
+The kernel is minimal collection of APIs, domains, fluents, models, plasms and taps that can be used to build out a framework that conforms to this architectural standard.  The kernel is designed to have a small footprint and the functionality of the kernel can be replaced and extended by a framework if required.
