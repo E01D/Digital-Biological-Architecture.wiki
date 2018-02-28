@@ -6,6 +6,8 @@ A static classes can contain code, but all work should be delegated to an [api](
 
 [Models](https://github.com/E01D/Digital-Biological-Architecture/wiki/Model) should never contain functionality.  If they do, they become a fluent and should be transitive.
 
+Keep apis and models focused by using branching tree structures.  It makes them easier to read, understand, design, edit, and perform dynamic replacement.  This law goes along with the guideline that a design should be fractal in nature.  
+
 # Guidelines
 
 A design that stands the test of time should be fractal in nature; a design that uses repeating patterns that scale and are the basis for higher order patterns that do the same.
