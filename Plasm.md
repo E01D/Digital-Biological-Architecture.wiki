@@ -4,10 +4,14 @@ A plasm is a model representing a scoped container that has state and is associa
 
 ## General Levels
 
-Framework - libraries that do not need global state
-Environmental - libraries that need global state
-Runtimic - libraries that need runtime / semantic analysis support. 
-Cellular - something above runtimes / TBD.  Possibly gets into rules based execution.  
+These levels help prevent libraries from getting too large.  There are general rules for what types of functionality go together when building out general libraries.
+
+* Framework - libraries that do not need global state
+* Environmental - libraries that need global state
+* Runtimic - libraries that need runtime / semantic analysis support. 
+* Cellular - something above runtimes / TBD.  Possibly gets into rules based execution.  
+* Base - basic set of tools that use the above libraries.  Note, this used to be all of them before understanding these general levels and how they break apart.
+
 
 ## Replacing Fluent Tap Roots
 
