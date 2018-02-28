@@ -2,7 +2,7 @@
 
 A static classes can contain code, but all work should be delegated to an [api](https://github.com/E01D/Digital-Biological-Architecture/wiki/Api) to enable the functionality to be changed at runtime.
 
-[Apis](https://github.com/E01D/Digital-Biological-Architecture/wiki/Api) should never contain state.  If they do, they become a fluent and should be transitive.  
+[Apis](https://github.com/E01D/Digital-Biological-Architecture/wiki/Api) should never contain state, with the exception of other apis.  If they do, they become a fluent and should be transitive.  
 
 [Models](https://github.com/E01D/Digital-Biological-Architecture/wiki/Model) should never contain functionality.  If they do, they become a fluent and should be transitive.
 
