@@ -15,5 +15,5 @@ These levels help prevent libraries from getting too large.  There are general r
 
 ## Replacing Fluent Tap Roots
 
-The plasm could possibly hold the information that fluent tap root currently holds.  Currently this idea is rejected as a dictionary would be needed, as static class takes care of the dictionary lookup part.
+The plasm could possibly hold the instances that hub tap root currently holds.  Currently this idea is rejected as it would get rid of type safety.  But it is an alternative design if speed is not a concern and more flexibility is needed.
 
