@@ -16,4 +16,4 @@ These levels help prevent libraries from getting too large.  There are general r
 ## Replacing Fluent Tap Roots
 
 The plasm could possibly hold the instances that hub tap root currently holds.  Currently this idea is rejected as it would get rid of type safety.  But it is an alternative design if speed is not a concern and more flexibility is needed.
-Nothing of the current design precludes this.
+Nothing of the current design precludes this design from being overlaid on top of the current one.
