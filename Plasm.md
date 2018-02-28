@@ -1,1 +1,1 @@
-A plasm is a model representing a scoped container that has state and is associated with a collection of apis.
+A plasm is a model representing a scoped container that has state and is associated with a collection of apis.  The concept of a plasm comes from the idea of cytoplasm that has enzymes and substrates; or in terms of this framework apis and scoped "global" models.  
