@@ -8,4 +8,4 @@ A static classes can contain code, but all work should be delegated to an [api](
 
 # Guidelines
 
-A design that stands the test of time should be fractal in nature.
+A design that stands the test of time should be fractal in nature; use repeating patterns that scale and are the basis for higher order patterns that do the same.
