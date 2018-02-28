@@ -8,5 +8,211 @@ An api is a stateless object except for containing references to  other apis, th
 
 Apis classes should not be too large in size and should be refactored to keep them small and focused.  When a class starts having groupings of methods that do different things, those grouping should be broken out into child apis. Below is an example showing how things were before and after a refactoring.
 
+```csharp
+    public class PlasmApi:PlasmApi_I
+    {
+        public AddressSpaceApi AddressSpace { get; set; } = new AddressSpaceApi();
+
+        
+
+        public Plasm_I IssuePlasm<TScopedState>()
+            where TScopedState : PlasmBase_I
+        {
+            lock (XKernel.Kernel.Plasms.SyncRoot)
+            {
+                var plasm = New<TScopedState>();
+
+                plasm.Address = ++XKernel.Kernel.Plasms.AddressSpace.LastIssuedPlasmAddress;
+
+                // If the address space for the plasm has been exhausted, then the addresses 
+                if (plasm.Address > XKernel.Kernel.Plasms.AddressSpace.MaxAddress)
+                {
+                    AddressSpace.ExtendPlasmAddressSpace();
+                }
+
+
+
+                return plasm;
+            }
+        }
+
+        public PlasmBase_I New<TScopedState>()
+        {
+            var myTypeInfo = CompileResultTypeInfo<TScopedState>();
+            var myType = myTypeInfo.AsType();
+            var myObject = XKernel.Api.New(myType);
+
+            return (PlasmBase_I)myObject;
+        }
+
+        public TypeInfo CompileResultTypeInfo<TScopedState>()
+        {
+            TypeBuilder tb = GetTypeBuilder<TScopedState>();
+
+            ConstructorBuilder constructor = tb.DefineDefaultConstructor(MethodAttributes.Public | MethodAttributes.SpecialName | MethodAttributes.RTSpecialName);
+
+            FieldBuilder customerNameBldr = tb.DefineField("_gen_PlasmAddress", typeof(string), FieldAttributes.Private);
+
+            PropertyBuilder addressProperty = tb.DefineProperty("PlasmAddress", PropertyAttributes.HasDefault, typeof(long), null);
+
+            // The property set and property get methods require a special
+            // set of attributes.
+            MethodAttributes getSetAttr = MethodAttributes.Public | MethodAttributes.SpecialName | MethodAttributes.HideBySig;
+
+            // Define the "get" accessor method for CustomerName.
+            MethodBuilder custNameGetPropMthdBldr = tb.DefineMethod("get_PlasmAddress", getSetAttr, typeof(long), Type.EmptyTypes);
+
+            ILGenerator addressPropertyGetterIl = custNameGetPropMthdBldr.GetILGenerator();
+
+            addressPropertyGetterIl.Emit(OpCodes.Ldarg_0);
+            addressPropertyGetterIl.Emit(OpCodes.Ldfld, customerNameBldr);
+            addressPropertyGetterIl.Emit(OpCodes.Ret);
+
+            // Define the "set" accessor method for CustomerName.
+            MethodBuilder custNameSetPropMthdBldr = tb.DefineMethod("set_PlasmAddress", getSetAttr, null, new Type[] { typeof(long) });
+
+            ILGenerator addressPropertySetterIl = custNameSetPropMthdBldr.GetILGenerator();
+
+            addressPropertySetterIl.Emit(OpCodes.Ldarg_0);
+            addressPropertySetterIl.Emit(OpCodes.Ldarg_1);
+            addressPropertySetterIl.Emit(OpCodes.Stfld, customerNameBldr);
+            addressPropertySetterIl.Emit(OpCodes.Ret);
+
+            // Last, we must map the two methods created above to our PropertyBuilder to 
+            // their corresponding behaviors, "get" and "set" respectively. 
+            addressProperty.SetGetMethod(custNameGetPropMthdBldr);
+            addressProperty.SetSetMethod(custNameSetPropMthdBldr);
+
+            TypeInfo objectTypeInfo = tb.CreateTypeInfo();
+
+            return objectTypeInfo;
+        }
+
+        public TypeBuilder GetTypeBuilder<TScopedState>()
+        {
+            var typeSignature = "Plasm_" + Guid.NewGuid().ToString("N");
+            var an = new AssemblyName(typeSignature);
+            var assemblyBuilder = AssemblyBuilder.DefineDynamicAssembly(new AssemblyName("PlasmAssembly_" + Guid.NewGuid().ToString("N")), AssemblyBuilderAccess.Run);
+            ModuleBuilder moduleBuilder = assemblyBuilder.DefineDynamicModule("MainModule");
+            TypeBuilder tb = moduleBuilder.DefineType(typeSignature,
+                TypeAttributes.Public |
+                TypeAttributes.Class |
+                TypeAttributes.AutoClass |
+                TypeAttributes.AnsiClass |
+                TypeAttributes.BeforeFieldInit |
+                TypeAttributes.AutoLayout,
+                typeof(TScopedState));
+            tb.AddInterfaceImplementation(typeof(PlasmBase_I));
+            return tb;
+        }
+    }
+```
+
+```csharp
+
+   public class PlasmApi:PlasmApi_I
+   {
+        public AddressSpaceApi AddressSpace { get; set; } = new AddressSpaceApi();
+
+        public CreationApi Creation { get; set; } = new CreationApi();
+
+        public Plasm_I IssuePlasm<TScopedState>()
+            where TScopedState : PlasmBase_I
+        {
+            lock (XKernel.Kernel.Plasms.SyncRoot)
+            {
+                var plasm = Creation.New<TScopedState>();
+
+                plasm.Address = ++XKernel.Kernel.Plasms.AddressSpace.LastIssuedPlasmAddress;
+
+                // If the address space for the plasm has been exhausted, then the addresses 
+                if (plasm.Address > XKernel.Kernel.Plasms.AddressSpace.MaxAddress)
+                {
+                    AddressSpace.ExtendPlasmAddressSpace();
+                }
+
+
+
+                return plasm;
+            }
+        }
+
+        
+    }
+
+    public class CreationApi
+    {
+        public PlasmBase_I New<TScopedState>()
+        {
+            var myTypeInfo = CompileResultTypeInfo<TScopedState>();
+            var myType = myTypeInfo.AsType();
+            var myObject = XKernel.Api.New(myType);
+
+            return (PlasmBase_I)myObject;
+        }
+
+        public TypeInfo CompileResultTypeInfo<TScopedState>()
+        {
+            TypeBuilder tb = GetTypeBuilder<TScopedState>();
+
+            ConstructorBuilder constructor = tb.DefineDefaultConstructor(MethodAttributes.Public | MethodAttributes.SpecialName | MethodAttributes.RTSpecialName);
+
+            FieldBuilder customerNameBldr = tb.DefineField("_gen_PlasmAddress", typeof(string), FieldAttributes.Private);
+
+            PropertyBuilder addressProperty = tb.DefineProperty("PlasmAddress", PropertyAttributes.HasDefault, typeof(long), null);
+
+            // The property set and property get methods require a special
+            // set of attributes.
+            MethodAttributes getSetAttr = MethodAttributes.Public | MethodAttributes.SpecialName | MethodAttributes.HideBySig;
+
+            // Define the "get" accessor method for CustomerName.
+            MethodBuilder custNameGetPropMthdBldr = tb.DefineMethod("get_PlasmAddress", getSetAttr, typeof(long), Type.EmptyTypes);
+
+            ILGenerator addressPropertyGetterIl = custNameGetPropMthdBldr.GetILGenerator();
+
+            addressPropertyGetterIl.Emit(OpCodes.Ldarg_0);
+            addressPropertyGetterIl.Emit(OpCodes.Ldfld, customerNameBldr);
+            addressPropertyGetterIl.Emit(OpCodes.Ret);
+
+            // Define the "set" accessor method for CustomerName.
+            MethodBuilder custNameSetPropMthdBldr = tb.DefineMethod("set_PlasmAddress", getSetAttr, null, new Type[] { typeof(long) });
+
+            ILGenerator addressPropertySetterIl = custNameSetPropMthdBldr.GetILGenerator();
+
+            addressPropertySetterIl.Emit(OpCodes.Ldarg_0);
+            addressPropertySetterIl.Emit(OpCodes.Ldarg_1);
+            addressPropertySetterIl.Emit(OpCodes.Stfld, customerNameBldr);
+            addressPropertySetterIl.Emit(OpCodes.Ret);
+
+            // Last, we must map the two methods created above to our PropertyBuilder to 
+            // their corresponding behaviors, "get" and "set" respectively. 
+            addressProperty.SetGetMethod(custNameGetPropMthdBldr);
+            addressProperty.SetSetMethod(custNameSetPropMthdBldr);
+
+            TypeInfo objectTypeInfo = tb.CreateTypeInfo();
+
+            return objectTypeInfo;
+        }
+
+        public TypeBuilder GetTypeBuilder<TScopedState>()
+        {
+            var typeSignature = "Plasm_" + Guid.NewGuid().ToString("N");
+            var an = new AssemblyName(typeSignature);
+            var assemblyBuilder = AssemblyBuilder.DefineDynamicAssembly(new AssemblyName("PlasmAssembly_" + Guid.NewGuid().ToString("N")), AssemblyBuilderAccess.Run);
+            ModuleBuilder moduleBuilder = assemblyBuilder.DefineDynamicModule("MainModule");
+            TypeBuilder tb = moduleBuilder.DefineType(typeSignature,
+                TypeAttributes.Public |
+                TypeAttributes.Class |
+                TypeAttributes.AutoClass |
+                TypeAttributes.AnsiClass |
+                TypeAttributes.BeforeFieldInit |
+                TypeAttributes.AutoLayout,
+                typeof(TScopedState));
+            tb.AddInterfaceImplementation(typeof(PlasmBase_I));
+            return tb;
+        }
+    }
+```
+
 
 
