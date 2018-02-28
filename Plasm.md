@@ -4,4 +4,4 @@ A plasm is a model representing a scoped container that has state and is associa
 
 ## Replacing Fluent Tap Roots
 
-The plasm could possibly hold the information that fluent tap root currently holds.
+The plasm could possibly hold the information that fluent tap root currently holds.  Currently this idea is rejected as a dictionary would be needed, as static class takes care of the dictionary lookup part.
