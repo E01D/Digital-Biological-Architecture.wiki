@@ -22,7 +22,7 @@ There is no support for classes but there is support for calling multiple method
 
 ## Three Dimensional
 
-There is support for multiple static classes but no instance support yet.  A program is composed of n number of static classes that can reference each other and n number of methods per class.  Since all code is contained in static classes (APIs), the Apis here are not replaceable at runtime.
+Three dimensional code is the type of programming that be accomplished with just static classes, static methods and lines of code.  With just three dimensions, there is no support for object instances.  Any API that is declared is a static class an thus no fluents can exist either.  The only way to do programmatic replacement at this level is to create another assembly, and to have the existing assemblies looking for any new assemblies to load.  Any new assemblies found would be invoked by calling their static members contained within.    Existing functionality cannot be replaced just by replacing a pointer.  A program is composed of n number of static classes that can reference each other and n number of methods per class.  Since all code is contained in static classes (APIs), the apis here are not replaceable at runtime.
 
 The APIs at this level are composed of the following three dimensional structure:
 
