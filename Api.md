@@ -4,12 +4,41 @@ An api is a stateless object except for containing references to  other apis, th
 
 # Design
 
+## One Dimensional
+
+A program consisting of a single method.  There is no support for classes or for calling methods.  The program is just a  single a method.
+
+* 1 Number of Domain / Static Class
+* 1 Number of Methods
+* N Number Lines of Code
+
+## Two Dimensional
+
+There is no support for classes but there is support for calling multiple methods.  The program is a single class with multiple methods. 
+
+* 1 Number of Domain / Static Class
+* N Number of Methods
+* N Number Lines of Code
+
 ## Three Dimensional
+
+There is support for multiple static classes but no instance support yet.  A program is composed of n number of static classes that can reference each other and n number of methods per class.  Since all code is contained in static classes (APIs), the Apis here are not replaceable at runtime.
 
 The APIs at this level are composed of the following three dimensional structure:
 
+* N Number of Domains / Static Classes
+* N Number of Methods
+* N Number Lines of Code
+
+
+
+## Four Dimensional with Replacable Apis
+
+The APIs at this level are composed of the following four dimensional structure:
+
 * N Number of Domains
-* N Number of Branches
+* N Number of Branches (Branches are Instances and replaceable)
+* N Number of Methods
 * N Number Lines of Code
 
 
@@ -228,8 +257,9 @@ Apis classes should not be too large in size and should be refactored to keep th
 The APIs at this level are composed of the following three dimensional structure:
 
 * N Number of Plasms 
-* N Number of API Hubs
+* N Number of API Hubs per Plasm
 * N Number of Branches
+* N Number of Methods
 * N Number Lines of Code
 
 Note that it is possible to replace any three dimensional code with four dimensional since the domains effectively host hubs and the hubs are just apis that are also fluents.
