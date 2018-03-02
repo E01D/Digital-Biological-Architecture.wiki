@@ -27,6 +27,50 @@ Two dimensional code is the type of programming that be accomplished with just a
 * N Number of Methods
 * N Number Lines of Code
 
+### Example
+
+```csharp
+    public static class XLog_Classic
+    {
+        public static Action<LogLevels, string, System.Exception> OnLog { get; set; } = Logger_OnLog;
+
+        public static void LogException(Exception exception, string message = null)
+        {
+            Log(LogLevels.Error, message, exception);
+        }
+
+        public static void LogError(string message)
+        {
+            Log(LogLevels.Error, message);
+        }
+
+        public static void LogWarning(string message)
+        {
+            Log(LogLevels.Warning, message);
+        }
+
+        public static void LogInfo(string message)
+        {
+            Log(LogLevels.Info, message);
+        }
+
+        public static void Log(LogLevels level, string message, System.Exception e = null)
+        {
+            OnLog(level, message, e);
+        }
+
+        /// <summary>
+        /// Logs the message to the screen
+        /// </summary>
+        /// <param name="logLevel"></param>
+        /// <param name="message"></param>
+        /// <param name="e"></param>
+        public static void Logger_OnLog(LogLevels logLevel, string message, System.Exception e = null)
+        {
+            System.Console.WriteLine(message);
+        }
+```
+
 ## Three Dimensional
 
 Three dimensional code is the type of programming that be accomplished with just static classes, static methods and lines of code.  With just three dimensions, there is no support for object instances; only primitives possibly including strings, are supported.  Any API that is declared is a static class and thus the domain and api are fused as single concept.  Because there is no instance support, no fluents can exist either.  The only way to do programmatic replacement at this level is to create another assembly, and to have the existing assemblies looking for any new assemblies to load.  Any new assemblies found would be invoked by calling their static members contained within.    Existing functionality cannot be replaced just by replacing a pointer.  A program is composed of n number of static classes that can reference each other and n number of methods per class.  Since all code is contained in static classes (APIs), the apis here are not replaceable at runtime.
@@ -43,10 +87,50 @@ Currently only primitives, strings, and Exceptions count at this level of dimens
 
 ### Example
 
+
 ```csharp
+    public static class XLog_Static
+    {
+        public static Action<LogLevels, string, System.Exception> OnLog { get; set; } = Logger.OnLog;
 
+        public static void LogException(Exception exception, string message = null)
+        {
+            Log(LogLevels.Error, message, exception);
+        }
+
+        public static void LogError(string message)
+        {
+            Log(LogLevels.Error, message);
+        }
+
+        public static void LogWarning(string message)
+        {
+            Log(LogLevels.Warning, message);
+        }
+
+        public static void LogInfo(string message)
+        {
+            Log(LogLevels.Info, message);
+        }
+
+        public static void Log(LogLevels level, string message, System.Exception e = null)
+        {
+            OnLog(level, message, e);
+        }
+
+
+        
+
+    }
+
+    public static class Logger
+    {
+        public static void OnLog(LogLevels level, string message, System.Exception e = null)
+        {
+            
+        }
+    }
 ```
-
 
 ## Four Dimensional with Replacable Apis
 
