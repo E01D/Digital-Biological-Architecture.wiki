@@ -4,6 +4,10 @@ An api is a stateless object except for containing references to  other apis, th
 
 # Design
 
+## Three Dimensional
+
+
+
 ## Keep Apis Focused Using Tree Structures
 
 Apis classes should not be too large in size and should be refactored to keep them small and focused.  When a class starts having groupings of methods that do different things, those grouping should be broken out into child apis. Below is an example showing how things were before and after a refactoring.  The result is that a programmer knows what methods are grouped and are related.  A programmer can also get an idea of what methods are higher in level than other methods.  Last, if an api were to be swapped out, it easier to write, test and swap out one that is smaller than larger.
@@ -213,6 +217,6 @@ Apis classes should not be too large in size and should be refactored to keep th
         }
     }
 ```
-
+## Four Dimensional
 
 
