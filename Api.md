@@ -259,7 +259,7 @@ Apis classes should not be too large in size and should be refactored to keep th
 ## Five Dimensional
 
 
-The APIs at this level are composed of the following three dimensional structure:
+The APIs at this level are composed of the following five dimensional structure:
 
 **Dimensional Breakdown:**
 
