@@ -262,10 +262,11 @@ Apis classes should not be too large in size and should be refactored to keep th
 The APIs at this level are composed of the following three dimensional structure:
 
 **Dimensional Breakdown:**
+
 * N Number of Plasms 
 * N Number of API Hubs per Plasm
 * N Number of Branch Instances (non-static)
 * N Number of Methods
 * N Number Lines of Code
 
-Note that it is possible to replace any three dimensional code with four dimensional since the domains effectively host hubs and the hubs are just apis that are also fluents.
+Note that it is possible to replace any four dimensional code with five dimensional since the domains effectively host hubs and the hubs are just apis that are also fluents.  Generally, the only limitation is that the four dimensional code can only be linked to one plasm instance at a time.  
