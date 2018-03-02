@@ -8,14 +8,17 @@ An api is a stateless object except for containing references to  other apis, th
 
 A program consisting of a single method.  There is no support for classes or for calling methods.  The program is just a  single a method.
 
+
+**Dimensional Breakdown:**
 * 1 Number of Domain / Static Class
 * 1 Number of Methods
 * N Number Lines of Code
 
 ## Two Dimensional
 
-There is no support for classes but there is support for calling multiple methods.  The program is a single class with multiple methods. 
+Two dimensional code is the type of programming that be accomplished with just a single classes, containing multiple static methods and their respective lines of code.  There is no support for multiple classes, but there is support for calling multiple methods.  In theory a new assembly can be generated, but with just two dimensional code, each assembly is limited to just one static class.  
 
+**Dimensional Breakdown:**
 * 1 Number of Domain / Static Class
 * N Number of Methods
 * N Number Lines of Code
@@ -26,6 +29,7 @@ Three dimensional code is the type of programming that be accomplished with just
 
 The APIs at this level are composed of the following three dimensional structure:
 
+**Dimensional Breakdown:**
 * N Number of Domains / Static Classes
 * N Number of Methods
 * N Number Lines of Code
@@ -36,6 +40,7 @@ The APIs at this level are composed of the following three dimensional structure
 
 The APIs at this level are composed of the following four dimensional structure:
 
+**Dimensional Breakdown:**
 * N Number of Domains
 * N Number of Branches (Branches are Instances and replaceable)
 * N Number of Methods
