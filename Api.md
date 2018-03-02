@@ -29,7 +29,7 @@ Two dimensional code is the type of programming that be accomplished with just a
 
 ## Three Dimensional
 
-Three dimensional code is the type of programming that be accomplished with just static classes, static methods and lines of code.  With just three dimensions, there is no support for object instances.  Any API that is declared is a static class and thus the domain and api are fused as single concept.  Because there is no instance support, no fluents can exist either.  The only way to do programmatic replacement at this level is to create another assembly, and to have the existing assemblies looking for any new assemblies to load.  Any new assemblies found would be invoked by calling their static members contained within.    Existing functionality cannot be replaced just by replacing a pointer.  A program is composed of n number of static classes that can reference each other and n number of methods per class.  Since all code is contained in static classes (APIs), the apis here are not replaceable at runtime.
+Three dimensional code is the type of programming that be accomplished with just static classes, static methods and lines of code.  With just three dimensions, there is no support for object instances; only primitives possibly including strings, are supported.  Any API that is declared is a static class and thus the domain and api are fused as single concept.  Because there is no instance support, no fluents can exist either.  The only way to do programmatic replacement at this level is to create another assembly, and to have the existing assemblies looking for any new assemblies to load.  Any new assemblies found would be invoked by calling their static members contained within.    Existing functionality cannot be replaced just by replacing a pointer.  A program is composed of n number of static classes that can reference each other and n number of methods per class.  Since all code is contained in static classes (APIs), the apis here are not replaceable at runtime.
 
 The APIs at this level are composed of the following three dimensional structure:
 
@@ -38,6 +38,14 @@ The APIs at this level are composed of the following three dimensional structure
 * N Number of Methods
 * N Number Lines of Code
 
+### Notes on Instance Support
+Currently only primitives, strings, and Exceptions count at this level of dimensionality. While exceptions are objects, they are also artifacts of a standard C# runtime and cannot be removed. Thus it can be argued they are a different type of primitive in the world of C# and .NET.
+
+### Example
+
+```csharp
+
+```
 
 
 ## Four Dimensional with Replacable Apis
