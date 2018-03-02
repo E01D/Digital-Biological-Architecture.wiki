@@ -1,8 +1,12 @@
 # Definition
 
-An api is a stateless object except for containing references to  other apis, that is an application programmer interface (API) that contains a series of methods and properties containing referring to child apis.  This framework considers the word 'api' to be an actual word that has a specific conceptual meaning and is not just a acronym.   Thus the lowercase spelling is used.
+The simplest definition for an API is a method within a static class.  
+
+In higher dimensions, an api is a stateless object except for containing references to  other apis, that is an application programmer interface (API) that contains a series of methods and properties containing referring to child apis.  This framework considers the word 'api' to be an actual word that has a specific conceptual meaning and is not just a acronym.   Thus the lowercase spelling is used.
 
 # Design
+
+The following outlines how to design apis at the various 
 
 ## One Dimensional
 
