@@ -69,6 +69,7 @@ Two dimensional code is the type of programming that be accomplished with just a
         {
             System.Console.WriteLine(message);
         }
+    }
 ```
 
 ## Three Dimensional
