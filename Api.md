@@ -22,6 +22,8 @@ A program consisting of a single method.  There is no support for classes or for
 
 Two dimensional code is the type of programming that be accomplished with just a single classes, containing multiple static methods and their respective lines of code.  There is no support for multiple classes, but there is support for calling multiple methods.  In theory a new assembly can be generated, but with just two dimensional code, each assembly is limited to just one static class.  
 
+Note: With the ability to load multiple assemblies, with the current definitions of two and three dimensional code, they can be the same. 
+
 **Dimensional Breakdown:**
 * 1 Number of Domain / Static Class
 * N Number of Methods
